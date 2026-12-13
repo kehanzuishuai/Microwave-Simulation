@@ -1,0 +1,49 @@
+Option Explicit
+
+Dim app, desktop, project, design, fields
+Set app = CreateObject("Ansoft.ElectronicsDesktop")
+Set desktop = app.GetAppDesktop()
+Set project = desktop.GetActiveProject()
+Set design = project.SetActiveDesign("SingleMode_8p2_to_12p4GHz")
+Set fields = design.GetModule("FieldsReporter")
+
+fields.SetPlotFolderSettings "ScaleE", Array( _
+    "NAME:FieldsPlotSettings", _
+    "Real time mode:=", True, _
+    Array("NAME:ColorMapSettings", _
+        "ColorMapType:=", "Spectrum", _
+        "SpectrumType:=", "Rainbow", _
+        "UniformColor:=", Array(127, 255, 255), _
+        "RampColor:=", Array(255, 127, 127)), _
+    Array("NAME:Scale3DSettings", _
+        "unit:=", 154, _
+        "m_nLevels:=", 18, _
+        "m_autoScale:=", False, _
+        "minvalue:=", 0, _
+        "maxvalue:=", 4500, _
+        "log:=", False, _
+        "IntrinsicMin:=", 0, _
+        "IntrinsicMax:=", 4500, _
+        "LimitFieldValuePrecision:=", False, _
+        "FieldValuePrecisionDigits:=", 4, _
+        "dB:=", False, _
+        "ScaleType:=", 0, _
+        "ValueNumberFormatTypeAuto:=", 0, _
+        "ValueNumberFormatTypeScientific:=", False, _
+        "ValueNumberFormatWidth:=", 8, _
+        "ValueNumberFormatPrecision:=", 3), _
+    Array("NAME:Marker3DSettings", _
+        "MarkerType:=", 0, _
+        "MarkerMapSize:=", False, _
+        "MarkerMapColor:=", False, _
+        "MarkerSize:=", 0.25), _
+    Array("NAME:Arrow3DSettings", _
+        "ArrowType:=", 1, _
+        "ArrowMapSize:=", True, _
+        "ArrowMapColor:=", True, _
+        "ShowArrowTail:=", True, _
+        "ArrowSize:=", 0.025))
+
+fields.UpdateQuantityFieldsPlots "ScaleE"
+project.Save
+WScript.Echo "SCALE_SET_DONE"

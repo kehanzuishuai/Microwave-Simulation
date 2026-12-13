@@ -1,0 +1,6045 @@
+$begin 'soln'
+	ObjectType='Terminal'
+	SolutionType='DiscreteSweep'
+	MajorVersion=2
+	MinorVersion=0
+	Producer=''
+	Name='Sweep1'
+	AdaptivePass=-1
+	$begin 'Frequencies'
+		$begin 'DataPoint'
+			Frequency=10000000000
+			DataType='None'
+			$begin 'SMatrix'
+				$begin 'FullMatrix'
+					m=3
+					n=3
+					$begin 'r0'
+						c(0.1698927252500488, 0.1323912106186481)
+						c(-0.5751795105093345, -0.5389044326759771)
+						c(0.02269739602311574, -0.5760593724645369)
+					$end 'r0'
+					$begin 'r1'
+						c(-0.5751795105093342, -0.5389044326759773)
+						c(0.1681574000175701, 0.1256630141655456)
+						c(0.01768906858811538, -0.5782469504243594)
+					$end 'r1'
+					$begin 'r2'
+						c(0.02269739602311545, -0.5760593724645368)
+						c(0.01768906858811571, -0.5782469504243596)
+						c(-0.4337949265936925, 0.3804996063710453)
+					$end 'r2'
+				$end 'FullMatrix'
+			$end 'SMatrix'
+			EnergyError=7286757.859190399
+			IeEnergyError=0
+			$begin 'PortImpedance'
+				MatrixSize=3
+				NumberOfBlocks=3
+				Block0_Size=1
+				$begin 'Block0'
+					$begin 'FullMatrix'
+						m=1
+						n=1
+						$begin 'r0'
+							c(272.8426664648538, 0)
+						$end 'r0'
+					$end 'FullMatrix'
+				$end 'Block0'
+				Block1_Size=1
+				$begin 'Block1'
+					$begin 'FullMatrix'
+						m=1
+						n=1
+						$begin 'r0'
+							c(272.8333897027107, 0)
+						$end 'r0'
+					$end 'FullMatrix'
+				$end 'Block1'
+				Block2_Size=1
+				$begin 'Block2'
+					$begin 'FullMatrix'
+						m=1
+						n=1
+						$begin 'r0'
+							c(273.1816354830753, 0)
+						$end 'r0'
+					$end 'FullMatrix'
+				$end 'Block2'
+			$end 'PortImpedance'
+			$begin 'Gamma'
+				MatrixSize=3
+				NumberOfBlocks=3
+				Block0_Size=1
+				$begin 'Block0'
+					$begin 'FullMatrix'
+						m=1
+						n=1
+						$begin 'r0'
+							c(0, 158.2369231240629)
+						$end 'r0'
+					$end 'FullMatrix'
+				$end 'Block0'
+				Block1_Size=1
+				$begin 'Block1'
+					$begin 'FullMatrix'
+						m=1
+						n=1
+						$begin 'r0'
+							c(0, 158.2368749059538)
+						$end 'r0'
+					$end 'FullMatrix'
+				$end 'Block1'
+				Block2_Size=1
+				$begin 'Block2'
+					$begin 'FullMatrix'
+						m=1
+						n=1
+						$begin 'r0'
+							c(0, 158.2374186715318)
+						$end 'r0'
+					$end 'FullMatrix'
+				$end 'Block2'
+			$end 'Gamma'
+			$begin 'ExtraHfssData'
+				$begin 'Zpi'
+					n=3
+					$begin 'r0'
+						c(272.8426664648538, 0)
+						c(272.8333897027107, 0)
+						c(273.1816354830753, 0)
+					$end 'r0'
+				$end 'Zpi'
+				$begin 'Zwave'
+					n=3
+					$begin 'r0'
+						c(498.9785800471894, 0)
+						c(498.9787320964735, 0)
+						c(498.9770174106506, 0)
+					$end 'r0'
+				$end 'Zwave'
+				$begin 'TerminalPMatrix'
+					m=3
+					n=3
+					$begin 'r0'
+						c(2, 0)
+						c(0, 0)
+						c(0, 0)
+					$end 'r0'
+					$begin 'r1'
+						c(0, 0)
+						c(2, 0)
+						c(0, 0)
+					$end 'r1'
+					$begin 'r2'
+						c(0, 0)
+						c(0, 0)
+						c(2, 0)
+					$end 'r2'
+				$end 'TerminalPMatrix'
+				$begin 'ModalGamma'
+					n=3
+					$begin 'r0'
+						c(0, 158.2369231240629)
+						c(0, 158.2368749059538)
+						c(0, 158.2374186715318)
+					$end 'r0'
+				$end 'ModalGamma'
+			$end 'ExtraHfssData'
+		$end 'DataPoint'
+	$end 'Frequencies'
+	$begin 'Ports'
+		Port(ModalEntryName='P1', TerminalEntryName='P1', PortName='P1', Mode=0, ModeName='1', TerminalName='', ParameterName='P1', MatrixIndex=0, PortType=0, IsPassive=true, PreferredImpedance=524288)
+		Port(ModalEntryName='P2', TerminalEntryName='P2', PortName='P2', Mode=0, ModeName='1', TerminalName='', ParameterName='P2', MatrixIndex=1, PortType=0, IsPassive=false, PreferredImpedance=524288)
+		Port(ModalEntryName='P3', TerminalEntryName='P3', PortName='P3', Mode=0, ModeName='1', TerminalName='', ParameterName='P3', MatrixIndex=2, PortType=0, IsPassive=true, PreferredImpedance=524288)
+	$end 'Ports'
+	$begin 'OtherStateSpaceModels'
+	$end 'OtherStateSpaceModels'
+	MultiTerminal=false
+	PortNames('P1', 'P2', 'P3')
+	PortModes(1, 1, 1)
+	PortTerminals('', '', '')
+	ModalData=true
+	PreferredImpedance='Zpi'
+	IeEnergyError=0
+$end 'soln'
+$begin 'freq'
+	Frequency=12400000000
+	DataType='None'
+	$begin 'SMatrix'
+		$begin 'FullMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(0.291906245224068, -0.0468102557559421)
+				c(-0.213815040358991, -0.906166987281558)
+				c(0.0121108772895059, -0.213535454395458)
+			$end 'r0'
+			$begin 'r1'
+				c(-0.213815040358992, -0.906166987281559)
+				c(0.291868772439301, -0.0401486794988243)
+				c(0.0189915030298974, -0.214440074844439)
+			$end 'r1'
+			$begin 'r2'
+				c(0.0121108772895084, -0.213535454395455)
+				c(0.0189915030298944, -0.214440074844435)
+				c(-0.0599967756374264, 0.950952732996701)
+			$end 'r2'
+		$end 'FullMatrix'
+	$end 'SMatrix'
+	EnergyError=0
+	IeEnergyError=0
+	$begin 'PortImpedance'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(242.70475081052, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(242.696667177793, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(243.008471243666, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'PortImpedance'
+	$begin 'Gamma'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 220.575067879033)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 220.575033288157)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 220.5754233769)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'Gamma'
+	$begin 'ExtraHfssData'
+		$begin 'Zpi'
+			n=3
+			$begin 'r0'
+				c(242.70475081052, 0)
+				c(242.696667177793, 0)
+				c(243.008471243666, 0)
+			$end 'r0'
+		$end 'Zpi'
+		$begin 'Zwave'
+			n=3
+			$begin 'r0'
+				c(443.869185233256, 0)
+				c(443.869254841424, 0)
+				c(443.868469856419, 0)
+			$end 'r0'
+		$end 'Zwave'
+		$begin 'TerminalPMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(2, 0)
+				c(0, 0)
+				c(0, 0)
+			$end 'r0'
+			$begin 'r1'
+				c(0, 0)
+				c(2, 0)
+				c(0, 0)
+			$end 'r1'
+			$begin 'r2'
+				c(0, 0)
+				c(0, 0)
+				c(2, 0)
+			$end 'r2'
+		$end 'TerminalPMatrix'
+		$begin 'ModalGamma'
+			n=3
+			$begin 'r0'
+				c(0, 220.575067879033)
+				c(0, 220.575033288157)
+				c(0, 220.5754233769)
+			$end 'r0'
+		$end 'ModalGamma'
+	$end 'ExtraHfssData'
+$end 'freq'
+$begin 'freq'
+	Frequency=12300000000
+	DataType='None'
+	$begin 'SMatrix'
+		$begin 'FullMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(0.282580059849757, 0.0291597920720668)
+				c(0.0110405724600057, -0.927415899596072)
+				c(0.0793555339998731, -0.229736306363138)
+			$end 'r0'
+			$begin 'r1'
+				c(0.011040572460006, -0.927415899596075)
+				c(0.280609926466291, 0.0413528834394238)
+				c(0.0860725074243303, -0.227853871157982)
+			$end 'r1'
+			$begin 'r2'
+				c(0.0793555339998724, -0.229736306363139)
+				c(0.0860725074243313, -0.227853871157983)
+				c(-0.345440502517685, 0.873080136554805)
+			$end 'r2'
+		$end 'FullMatrix'
+	$end 'SMatrix'
+	EnergyError=0
+	IeEnergyError=0
+	$begin 'PortImpedance'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(243.477615749267, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(243.469502288986, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(243.782250126415, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'PortImpedance'
+	$begin 'Gamma'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 218.10180347695)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 218.101768493815)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 218.102163006141)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'Gamma'
+	$begin 'ExtraHfssData'
+		$begin 'Zpi'
+			n=3
+			$begin 'r0'
+				c(243.477615749267, 0)
+				c(243.469502288986, 0)
+				c(243.782250126415, 0)
+			$end 'r0'
+		$end 'Zpi'
+		$begin 'Zwave'
+			n=3
+			$begin 'r0'
+				c(445.282458750441, 0)
+				c(445.282530172953, 0)
+				c(445.281724727268, 0)
+			$end 'r0'
+		$end 'Zwave'
+		$begin 'TerminalPMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(2, 0)
+				c(0, 0)
+				c(0, 0)
+			$end 'r0'
+			$begin 'r1'
+				c(0, 0)
+				c(2, 0)
+				c(0, 0)
+			$end 'r1'
+			$begin 'r2'
+				c(0, 0)
+				c(0, 0)
+				c(2, 0)
+			$end 'r2'
+		$end 'TerminalPMatrix'
+		$begin 'ModalGamma'
+			n=3
+			$begin 'r0'
+				c(0, 218.10180347695)
+				c(0, 218.101768493815)
+				c(0, 218.102163006141)
+			$end 'r0'
+		$end 'ModalGamma'
+	$end 'ExtraHfssData'
+$end 'freq'
+$begin 'freq'
+	Frequency=12200000000
+	DataType='None'
+	$begin 'SMatrix'
+		$begin 'FullMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(0.255885483037606, 0.098353124889391)
+				c(0.230853094272097, -0.893322652814379)
+				c(0.154552836348052, -0.222809761917095)
+			$end 'r0'
+			$begin 'r1'
+				c(0.230853094272097, -0.893322652814381)
+				c(0.249627489053396, 0.114423169198351)
+				c(0.159931576929559, -0.218396045280138)
+			$end 'r1'
+			$begin 'r2'
+				c(0.154552836348052, -0.222809761917095)
+				c(0.159931576929558, -0.218396045280138)
+				c(-0.586065811611675, 0.713947584447198)
+			$end 'r2'
+		$end 'FullMatrix'
+	$end 'SMatrix'
+	EnergyError=0
+	IeEnergyError=0
+	$begin 'PortImpedance'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(244.277272463247, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(244.269128100399, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(244.582851932477, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'PortImpedance'
+	$begin 'Gamma'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 215.620541513716)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 215.620506128012)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 215.620905180197)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'Gamma'
+	$begin 'ExtraHfssData'
+		$begin 'Zpi'
+			n=3
+			$begin 'r0'
+				c(244.277272463247, 0)
+				c(244.269128100399, 0)
+				c(244.582851932477, 0)
+			$end 'r0'
+		$end 'Zpi'
+		$begin 'Zwave'
+			n=3
+			$begin 'r0'
+				c(446.744722380169, 0)
+				c(446.744795695909, 0)
+				c(446.743968899979, 0)
+			$end 'r0'
+		$end 'Zwave'
+		$begin 'TerminalPMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(2, 0)
+				c(0, 0)
+				c(0, 0)
+			$end 'r0'
+			$begin 'r1'
+				c(0, 0)
+				c(2, 0)
+				c(0, 0)
+			$end 'r1'
+			$begin 'r2'
+				c(0, 0)
+				c(0, 0)
+				c(2, 0)
+			$end 'r2'
+		$end 'TerminalPMatrix'
+		$begin 'ModalGamma'
+			n=3
+			$begin 'r0'
+				c(0, 215.620541513716)
+				c(0, 215.620506128012)
+				c(0, 215.620905180197)
+			$end 'r0'
+		$end 'ModalGamma'
+	$end 'ExtraHfssData'
+$end 'freq'
+$begin 'freq'
+	Frequency=12100000000
+	DataType='None'
+	$begin 'SMatrix'
+		$begin 'FullMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(0.213624317550084, 0.157186940162058)
+				c(0.433120432053315, -0.808194971589007)
+				c(0.22948774956959, -0.190315182861034)
+			$end 'r0'
+			$begin 'r1'
+				c(0.433120432053315, -0.808194971589007)
+				c(0.20171213871841, 0.174791190340037)
+				c(0.232556609084547, -0.184133798311034)
+			$end 'r1'
+			$begin 'r2'
+				c(0.229487749569591, -0.190315182861035)
+				c(0.232556609084548, -0.184133798311035)
+				c(-0.761001517493934, 0.493967976930322)
+			$end 'r2'
+		$end 'FullMatrix'
+	$end 'SMatrix'
+	EnergyError=0
+	IeEnergyError=0
+	$begin 'PortImpedance'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(245.105068033879, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(245.096891636946, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(245.411625277449, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'PortImpedance'
+	$begin 'Gamma'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 213.131002667727)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 213.13096686869)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 213.131370582112)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'Gamma'
+	$begin 'ExtraHfssData'
+		$begin 'Zpi'
+			n=3
+			$begin 'r0'
+				c(245.105068033879, 0)
+				c(245.096891636946, 0)
+				c(245.411625277449, 0)
+			$end 'r0'
+		$end 'Zpi'
+		$begin 'Zwave'
+			n=3
+			$begin 'r0'
+				c(448.258439223111, 0)
+				c(448.25851451588, 0)
+				c(448.257665424643, 0)
+			$end 'r0'
+		$end 'Zwave'
+		$begin 'TerminalPMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(2, 0)
+				c(0, 0)
+				c(0, 0)
+			$end 'r0'
+			$begin 'r1'
+				c(0, 0)
+				c(2, 0)
+				c(0, 0)
+			$end 'r1'
+			$begin 'r2'
+				c(0, 0)
+				c(0, 0)
+				c(2, 0)
+			$end 'r2'
+		$end 'TerminalPMatrix'
+		$begin 'ModalGamma'
+			n=3
+			$begin 'r0'
+				c(0, 213.131002667727)
+				c(0, 213.13096686869)
+				c(0, 213.131370582112)
+			$end 'r0'
+		$end 'ModalGamma'
+	$end 'ExtraHfssData'
+$end 'freq'
+$begin 'freq'
+	Frequency=12000000000
+	DataType='None'
+	$begin 'SMatrix'
+		$begin 'FullMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(0.158609541135092, 0.202231048241823)
+				c(0.606931409622663, -0.678724100214551)
+				c(0.295475676059597, -0.132693636797139)
+			$end 'r0'
+			$begin 'r1'
+				c(0.606931409622662, -0.678724100214549)
+				c(0.140771859688385, 0.218813784408605)
+				c(0.295681216465299, -0.125874101004364)
+			$end 'r1'
+			$begin 'r2'
+				c(0.295475676059596, -0.132693636797139)
+				c(0.295681216465299, -0.125874101004364)
+				c(-0.857452016111858, 0.237888403673502)
+			$end 'r2'
+		$end 'FullMatrix'
+	$end 'SMatrix'
+	EnergyError=0
+	IeEnergyError=0
+	$begin 'PortImpedance'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(245.962440620381, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(245.954230997339, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(246.270009956052, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'PortImpedance'
+	$begin 'Gamma'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 210.632893457658)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 210.632857234043)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 210.633265735505)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'Gamma'
+	$begin 'ExtraHfssData'
+		$begin 'Zpi'
+			n=3
+			$begin 'r0'
+				c(245.962440620381, 0)
+				c(245.954230997339, 0)
+				c(246.270009956052, 0)
+			$end 'r0'
+		$end 'Zpi'
+		$begin 'Zwave'
+			n=3
+			$begin 'r0'
+				c(449.826238905198, 0)
+				c(449.826316264125, 0)
+				c(449.825443872449, 0)
+			$end 'r0'
+		$end 'Zwave'
+		$begin 'TerminalPMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(2, 0)
+				c(0, 0)
+				c(0, 0)
+			$end 'r0'
+			$begin 'r1'
+				c(0, 0)
+				c(2, 0)
+				c(0, 0)
+			$end 'r1'
+			$begin 'r2'
+				c(0, 0)
+				c(0, 0)
+				c(2, 0)
+			$end 'r2'
+		$end 'TerminalPMatrix'
+		$begin 'ModalGamma'
+			n=3
+			$begin 'r0'
+				c(0, 210.632893457658)
+				c(0, 210.632857234043)
+				c(0, 210.633265735505)
+			$end 'r0'
+		$end 'ModalGamma'
+	$end 'ExtraHfssData'
+$end 'freq'
+$begin 'freq'
+	Frequency=11900000000
+	DataType='None'
+	$begin 'SMatrix'
+		$begin 'FullMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(0.09464256555483, 0.230668553661318)
+				c(0.743390907127954, -0.513621627848806)
+				c(0.34432926414379, -0.0532441883826977)
+			$end 'r0'
+			$begin 'r1'
+				c(0.743390907128025, -0.513621627848851)
+				c(0.0716215868235295, 0.243899521714658)
+				c(0.34166033386196, -0.0470570980716531)
+			$end 'r1'
+			$begin 'r2'
+				c(0.344329264143802, -0.0532441883827065)
+				c(0.341660333861946, -0.0470570980716442)
+				c(-0.871131502161526, -0.0280386516415622)
+			$end 'r2'
+		$end 'FullMatrix'
+	$end 'SMatrix'
+	EnergyError=0
+	IeEnergyError=0
+	$begin 'PortImpedance'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(246.850927324959, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(246.842683218906, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(247.159544815843, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'PortImpedance'
+	$begin 'Gamma'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 208.125905276714)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 208.125868616766)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 208.12628203884)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'Gamma'
+	$begin 'ExtraHfssData'
+		$begin 'Zpi'
+			n=3
+			$begin 'r0'
+				c(246.850927324959, 0)
+				c(246.842683218906, 0)
+				c(247.159544815843, 0)
+			$end 'r0'
+		$end 'Zpi'
+		$begin 'Zwave'
+			n=3
+			$begin 'r0'
+				c(451.450931957461, 0)
+				c(451.451011477452, 0)
+				c(451.450114715105, 0)
+			$end 'r0'
+		$end 'Zwave'
+		$begin 'TerminalPMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(2, 0)
+				c(0, 0)
+				c(0, 0)
+			$end 'r0'
+			$begin 'r1'
+				c(0, 0)
+				c(2, 0)
+				c(0, 0)
+			$end 'r1'
+			$begin 'r2'
+				c(0, 0)
+				c(0, 0)
+				c(2, 0)
+			$end 'r2'
+		$end 'TerminalPMatrix'
+		$begin 'ModalGamma'
+			n=3
+			$begin 'r0'
+				c(0, 208.125905276714)
+				c(0, 208.125868616766)
+				c(0, 208.12628203884)
+			$end 'r0'
+		$end 'ModalGamma'
+	$end 'ExtraHfssData'
+$end 'freq'
+$begin 'freq'
+	Frequency=11700000000
+	DataType='None'
+	$begin 'SMatrix'
+		$begin 'FullMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(-0.0412841631376621, 0.231713131845587)
+				c(0.880728718742531, -0.118478640509286)
+				c(0.365530910460398, 0.145847631545861)
+			$end 'r0'
+			$begin 'r1'
+				c(0.880728718742529, -0.118478640509286)
+				c(-0.0696212141645894, 0.233727750280659)
+				c(0.35917384027423, 0.147641841883879)
+			$end 'r1'
+			$begin 'r2'
+				c(0.365530910460398, 0.145847631545861)
+				c(0.359173840274231, 0.147641841883879)
+				c(-0.672326680408663, -0.492228093132564)
+			$end 'r2'
+		$end 'FullMatrix'
+	$end 'SMatrix'
+	EnergyError=0
+	IeEnergyError=0
+	$begin 'PortImpedance'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(248.727939361291, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(248.719622234701, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(249.03876894007, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'PortImpedance'
+	$begin 'Gamma'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 203.083975554943)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 203.083937984846)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 203.084361670858)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'Gamma'
+	$begin 'ExtraHfssData'
+		$begin 'Zpi'
+			n=3
+			$begin 'r0'
+				c(248.727939361291, 0)
+				c(248.719622234701, 0)
+				c(249.03876894007, 0)
+			$end 'r0'
+		$end 'Zpi'
+		$begin 'Zwave'
+			n=3
+			$begin 'r0'
+				c(454.883241993853, 0)
+				c(454.883326146286, 0)
+				c(454.88237714312, 0)
+			$end 'r0'
+		$end 'Zwave'
+		$begin 'TerminalPMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(2, 0)
+				c(0, 0)
+				c(0, 0)
+			$end 'r0'
+			$begin 'r1'
+				c(0, 0)
+				c(2, 0)
+				c(0, 0)
+			$end 'r1'
+			$begin 'r2'
+				c(0, 0)
+				c(0, 0)
+				c(2, 0)
+			$end 'r2'
+		$end 'TerminalPMatrix'
+		$begin 'ModalGamma'
+			n=3
+			$begin 'r0'
+				c(0, 203.083975554943)
+				c(0, 203.083937984846)
+				c(0, 203.084361670858)
+			$end 'r0'
+		$end 'ModalGamma'
+	$end 'ExtraHfssData'
+$end 'freq'
+$begin 'freq'
+	Frequency=11600000000
+	DataType='None'
+	$begin 'SMatrix'
+		$begin 'FullMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(-0.103020653436198, 0.204650946463883)
+				c(0.87643502850908, 0.0887654217070089)
+				c(0.331106363834796, 0.248707964521803)
+			$end 'r0'
+			$begin 'r1'
+				c(0.876435028509083, 0.0887654217070092)
+				c(-0.130902307659187, 0.200413880697475)
+				c(0.324628734032859, 0.247583093172708)
+			$end 'r1'
+			$begin 'r2'
+				c(0.331106363834796, 0.248707964521803)
+				c(0.324628734032857, 0.247583093172707)
+				c(-0.486711901463662, -0.651876710889725)
+			$end 'r2'
+		$end 'FullMatrix'
+	$end 'SMatrix'
+	EnergyError=0
+	IeEnergyError=0
+	$begin 'PortImpedance'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(249.720116756666, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(249.711760937094, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(250.032114397863, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'PortImpedance'
+	$begin 'Gamma'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 200.548331247716)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 200.548293202599)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 200.5487222455)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'Gamma'
+	$begin 'ExtraHfssData'
+		$begin 'Zpi'
+			n=3
+			$begin 'r0'
+				c(249.720116756666, 0)
+				c(249.711760937094, 0)
+				c(250.032114397863, 0)
+			$end 'r0'
+		$end 'Zpi'
+		$begin 'Zwave'
+			n=3
+			$begin 'r0'
+				c(456.697536576291, 0)
+				c(456.697623214333, 0)
+				c(456.696646180569, 0)
+			$end 'r0'
+		$end 'Zwave'
+		$begin 'TerminalPMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(2, 0)
+				c(0, 0)
+				c(0, 0)
+			$end 'r0'
+			$begin 'r1'
+				c(0, 0)
+				c(2, 0)
+				c(0, 0)
+			$end 'r1'
+			$begin 'r2'
+				c(0, 0)
+				c(0, 0)
+				c(2, 0)
+			$end 'r2'
+		$end 'TerminalPMatrix'
+		$begin 'ModalGamma'
+			n=3
+			$begin 'r0'
+				c(0, 200.548331247716)
+				c(0, 200.548293202599)
+				c(0, 200.5487222455)
+			$end 'r0'
+		$end 'ModalGamma'
+	$end 'ExtraHfssData'
+$end 'freq'
+$begin 'freq'
+	Frequency=11800000000
+	DataType='None'
+	$begin 'SMatrix'
+		$begin 'FullMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(0.0263201274063651, 0.240678319636982)
+				c(0.835967937183356, -0.323134342795801)
+				c(0.369245374935446, 0.0422001770866399)
+			$end 'r0'
+			$begin 'r1'
+				c(0.835967937183357, -0.323134342795801)
+				c(-0.000356427704434115, 0.248794742040323)
+				c(0.364240971490471, 0.0465979450983486)
+			$end 'r1'
+			$begin 'r2'
+				c(0.369245374935445, 0.0422001770866392)
+				c(0.364240971490469, 0.0465979450983489)
+				c(-0.805836296243598, -0.278679041191349)
+			$end 'r2'
+		$end 'FullMatrix'
+	$end 'SMatrix'
+	EnergyError=0
+	IeEnergyError=0
+	$begin 'PortImpedance'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(247.772172893944, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(247.763892978331, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(248.081876467772, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'PortImpedance'
+	$begin 'Gamma'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 205.609713342707)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 205.609676234126)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 205.61009471553)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'Gamma'
+	$begin 'ExtraHfssData'
+		$begin 'Zpi'
+			n=3
+			$begin 'r0'
+				c(247.772172893944, 0)
+				c(247.763892978331, 0)
+				c(248.081876467772, 0)
+			$end 'r0'
+		$end 'Zpi'
+		$begin 'Zwave'
+			n=3
+			$begin 'r0'
+				c(453.135525724191, 0)
+				c(453.135607506414, 0)
+				c(453.134685232507, 0)
+			$end 'r0'
+		$end 'Zwave'
+		$begin 'TerminalPMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(2, 0)
+				c(0, 0)
+				c(0, 0)
+			$end 'r0'
+			$begin 'r1'
+				c(0, 0)
+				c(2, 0)
+				c(0, 0)
+			$end 'r1'
+			$begin 'r2'
+				c(0, 0)
+				c(0, 0)
+				c(2, 0)
+			$end 'r2'
+		$end 'TerminalPMatrix'
+		$begin 'ModalGamma'
+			n=3
+			$begin 'r0'
+				c(0, 205.609713342707)
+				c(0, 205.609676234126)
+				c(0, 205.61009471553)
+			$end 'r0'
+		$end 'ModalGamma'
+	$end 'ExtraHfssData'
+$end 'freq'
+$begin 'freq'
+	Frequency=11400000000
+	DataType='None'
+	$begin 'SMatrix'
+		$begin 'FullMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(-0.190529047669268, 0.106787754625497)
+				c(0.728820550184885, 0.466485073516497)
+				c(0.176046202935081, 0.415349339355362)
+			$end 'r0'
+			$begin 'r1'
+				c(0.728820550184885, 0.466485073516497)
+				c(-0.212185195308232, 0.0924812488010163)
+				c(0.172825765415847, 0.409595163710642)
+			$end 'r1'
+			$begin 'r2'
+				c(0.176046202935081, 0.415349339355362)
+				c(0.172825765415846, 0.409595163710642)
+				c(-0.0387593749991134, -0.772886426489793)
+			$end 'r2'
+		$end 'FullMatrix'
+	$end 'SMatrix'
+	EnergyError=0
+	IeEnergyError=0
+	$begin 'PortImpedance'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(251.821977278419, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(251.813539272466, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(252.136446542632, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'PortImpedance'
+	$begin 'Gamma'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 195.445779290486)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 195.445740252115)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 195.446180496127)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'Gamma'
+	$begin 'ExtraHfssData'
+		$begin 'Zpi'
+			n=3
+			$begin 'r0'
+				c(251.821977278419, 0)
+				c(251.813539272466, 0)
+				c(252.136446542632, 0)
+			$end 'r0'
+		$end 'Zpi'
+		$begin 'Zwave'
+			n=3
+			$begin 'r0'
+				c(460.540987213174, 0)
+				c(460.541079201722, 0)
+				c(460.54004182943, 0)
+			$end 'r0'
+		$end 'Zwave'
+		$begin 'TerminalPMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(2, 0)
+				c(0, 0)
+				c(0, 0)
+			$end 'r0'
+			$begin 'r1'
+				c(0, 0)
+				c(2, 0)
+				c(0, 0)
+			$end 'r1'
+			$begin 'r2'
+				c(0, 0)
+				c(0, 0)
+				c(2, 0)
+			$end 'r2'
+		$end 'TerminalPMatrix'
+		$begin 'ModalGamma'
+			n=3
+			$begin 'r0'
+				c(0, 195.445779290486)
+				c(0, 195.445740252115)
+				c(0, 195.446180496127)
+			$end 'r0'
+		$end 'ModalGamma'
+	$end 'ExtraHfssData'
+$end 'freq'
+$begin 'freq'
+	Frequency=11300000000
+	DataType='None'
+	$begin 'SMatrix'
+		$begin 'FullMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(-0.209466157043324, 0.0442459026398474)
+				c(0.595464322006444, 0.617231155551405)
+				c(0.0651065889196403, 0.463006806717156)
+			$end 'r0'
+			$begin 'r1'
+				c(0.595464322006445, 0.617231155551406)
+				c(-0.226381918055284, 0.0270620731941364)
+				c(0.0646263935295544, 0.45638825846585)
+			$end 'r1'
+			$begin 'r2'
+				c(0.0651065889196403, 0.463006806717156)
+				c(0.0646263935295544, 0.45638825846585)
+				c(0.182189279992617, -0.73193311310698)
+			$end 'r2'
+		$end 'FullMatrix'
+	$end 'SMatrix'
+	EnergyError=0
+	IeEnergyError=0
+	$begin 'PortImpedance'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(252.936194694554, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(252.927713000022, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(253.251972618443, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'PortImpedance'
+	$begin 'Gamma'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 192.878044576474)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 192.878005018396)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 192.878451123249)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'Gamma'
+	$begin 'ExtraHfssData'
+		$begin 'Zpi'
+			n=3
+			$begin 'r0'
+				c(252.936194694554, 0)
+				c(252.927713000022, 0)
+				c(253.251972618443, 0)
+			$end 'r0'
+		$end 'Zpi'
+		$begin 'Zwave'
+			n=3
+			$begin 'r0'
+				c(462.578433874563, 0)
+				c(462.578528746523, 0)
+				c(462.577458857556, 0)
+			$end 'r0'
+		$end 'Zwave'
+		$begin 'TerminalPMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(2, 0)
+				c(0, 0)
+				c(0, 0)
+			$end 'r0'
+			$begin 'r1'
+				c(0, 0)
+				c(2, 0)
+				c(0, 0)
+			$end 'r1'
+			$begin 'r2'
+				c(0, 0)
+				c(0, 0)
+				c(2, 0)
+			$end 'r2'
+		$end 'TerminalPMatrix'
+		$begin 'ModalGamma'
+			n=3
+			$begin 'r0'
+				c(0, 192.878044576474)
+				c(0, 192.878005018396)
+				c(0, 192.878451123249)
+			$end 'r0'
+		$end 'ModalGamma'
+	$end 'ExtraHfssData'
+$end 'freq'
+$begin 'freq'
+	Frequency=11500000000
+	DataType='None'
+	$begin 'SMatrix'
+		$begin 'FullMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(-0.154101609810987, 0.161804698318959)
+				c(0.824501852342118, 0.287260988102351)
+				c(0.266747161637465, 0.341461133092489)
+			$end 'r0'
+			$begin 'r1'
+				c(0.824501852342119, 0.287260988102351)
+				c(-0.179608988724713, 0.151930961499607)
+				c(0.261390478527604, 0.337654308488843)
+			$end 'r1'
+			$begin 'r2'
+				c(0.266747161637464, 0.341461133092488)
+				c(0.261390478527602, 0.337654308488841)
+				c(-0.268536279372514, -0.746862168475784)
+			$end 'r2'
+		$end 'FullMatrix'
+	$end 'SMatrix'
+	EnergyError=0
+	IeEnergyError=0
+	$begin 'PortImpedance'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(250.750735019027, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(250.742338937595, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(251.063945069515, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'PortImpedance'
+	$begin 'Gamma'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 198.002399828887)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 198.002361294582)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 198.002795854143)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'Gamma'
+	$begin 'ExtraHfssData'
+		$begin 'Zpi'
+			n=3
+			$begin 'r0'
+				c(250.750735019027, 0)
+				c(250.742338937595, 0)
+				c(251.063945069515, 0)
+			$end 'r0'
+		$end 'Zpi'
+		$begin 'Zwave'
+			n=3
+			$begin 'r0'
+				c(458.582121083747, 0)
+				c(458.582210330881, 0)
+				c(458.58120387396, 0)
+			$end 'r0'
+		$end 'Zwave'
+		$begin 'TerminalPMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(2, 0)
+				c(0, 0)
+				c(0, 0)
+			$end 'r0'
+			$begin 'r1'
+				c(0, 0)
+				c(2, 0)
+				c(0, 0)
+			$end 'r1'
+			$begin 'r2'
+				c(0, 0)
+				c(0, 0)
+				c(2, 0)
+			$end 'r2'
+		$end 'TerminalPMatrix'
+		$begin 'ModalGamma'
+			n=3
+			$begin 'r0'
+				c(0, 198.002399828887)
+				c(0, 198.002361294582)
+				c(0, 198.002795854143)
+			$end 'r0'
+		$end 'ModalGamma'
+	$end 'ExtraHfssData'
+$end 'freq'
+$begin 'freq'
+	Frequency=11200000000
+	DataType='None'
+	$begin 'SMatrix'
+		$begin 'FullMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(-0.209511577982864, -0.0205191642319729)
+				c(0.432300591217332, 0.732019882388823)
+				c(-0.0580003186957488, 0.479148115139925)
+			$end 'r0'
+			$begin 'r1'
+				c(0.432300591217331, 0.732019882388822)
+				c(-0.22142584266341, -0.0389270242461947)
+				c(-0.0556483816749539, 0.472886488728208)
+			$end 'r1'
+			$begin 'r2'
+				c(-0.0580003186957487, 0.479148115139925)
+				c(-0.055648381674954, 0.472886488728208)
+				c(0.376122228203557, -0.631558977954953)
+			$end 'r2'
+		$end 'FullMatrix'
+	$end 'SMatrix'
+	EnergyError=0
+	IeEnergyError=0
+	$begin 'PortImpedance'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(254.095923071247, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(254.087395814265, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(254.413061943887, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'PortImpedance'
+	$begin 'Gamma'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 190.298745790758)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 190.298705696511)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 190.299157847833)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'Gamma'
+	$begin 'ExtraHfssData'
+		$begin 'Zpi'
+			n=3
+			$begin 'r0'
+				c(254.095923071247, 0)
+				c(254.087395814265, 0)
+				c(254.413061943887, 0)
+			$end 'r0'
+		$end 'Zpi'
+		$begin 'Zwave'
+			n=3
+			$begin 'r0'
+				c(464.699097565749, 0)
+				c(464.69919547372, 0)
+				c(464.698091347154, 0)
+			$end 'r0'
+		$end 'Zwave'
+		$begin 'TerminalPMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(2, 0)
+				c(0, 0)
+				c(0, 0)
+			$end 'r0'
+			$begin 'r1'
+				c(0, 0)
+				c(2, 0)
+				c(0, 0)
+			$end 'r1'
+			$begin 'r2'
+				c(0, 0)
+				c(0, 0)
+				c(2, 0)
+			$end 'r2'
+		$end 'TerminalPMatrix'
+		$begin 'ModalGamma'
+			n=3
+			$begin 'r0'
+				c(0, 190.298745790758)
+				c(0, 190.298705696511)
+				c(0, 190.299157847833)
+			$end 'r0'
+		$end 'ModalGamma'
+	$end 'ExtraHfssData'
+$end 'freq'
+$begin 'freq'
+	Frequency=11100000000
+	DataType='None'
+	$begin 'SMatrix'
+		$begin 'FullMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(-0.190846138466199, -0.0819978681902293)
+				c(0.248538964353205, 0.805403849059436)
+				c(-0.18395294971422, 0.461051446646379)
+			$end 'r0'
+			$begin 'r1'
+				c(0.248538964353205, 0.805403849059435)
+				c(-0.198071206871011, -0.100108609395319)
+				c(-0.179190161819806, 0.45627839348261)
+			$end 'r1'
+			$begin 'r2'
+				c(-0.183952949714221, 0.461051446646377)
+				c(-0.179190161819804, 0.456278393482609)
+				c(0.52844733251702, -0.483773920483822)
+			$end 'r2'
+		$end 'FullMatrix'
+	$end 'SMatrix'
+	EnergyError=0
+	IeEnergyError=0
+	$begin 'PortImpedance'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(255.303901502034, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(255.29532668961, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(255.622456676952, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'PortImpedance'
+	$begin 'Gamma'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 187.707406226122)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 187.707365578367)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 187.707823971719)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'Gamma'
+	$begin 'ExtraHfssData'
+		$begin 'Zpi'
+			n=3
+			$begin 'r0'
+				c(255.303901502034, 0)
+				c(255.29532668961, 0)
+				c(255.622456676952, 0)
+			$end 'r0'
+		$end 'Zpi'
+		$begin 'Zwave'
+			n=3
+			$begin 'r0'
+				c(466.907986460404, 0)
+				c(466.908087568647, 0)
+				c(466.906947352119, 0)
+			$end 'r0'
+		$end 'Zwave'
+		$begin 'TerminalPMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(2, 0)
+				c(0, 0)
+				c(0, 0)
+			$end 'r0'
+			$begin 'r1'
+				c(0, 0)
+				c(2, 0)
+				c(0, 0)
+			$end 'r1'
+			$begin 'r2'
+				c(0, 0)
+				c(0, 0)
+				c(2, 0)
+			$end 'r2'
+		$end 'TerminalPMatrix'
+		$begin 'ModalGamma'
+			n=3
+			$begin 'r0'
+				c(0, 187.707406226122)
+				c(0, 187.707365578367)
+				c(0, 187.707823971719)
+			$end 'r0'
+		$end 'ModalGamma'
+	$end 'ExtraHfssData'
+$end 'freq'
+$begin 'freq'
+	Frequency=11000000000
+	DataType='None'
+	$begin 'SMatrix'
+		$begin 'FullMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(-0.155235857778012, -0.134947471516129)
+				c(0.0542433868860437, 0.83416207883938)
+				c(-0.302998207471921, 0.408796252264652)
+			$end 'r0'
+			$begin 'r1'
+				c(0.0542433868860422, 0.83416207883938)
+				c(-0.158531213881035, -0.151548838014745)
+				c(-0.296665073435363, 0.406351964841897)
+			$end 'r1'
+			$begin 'r2'
+				c(-0.30299820747192, 0.408796252264654)
+				c(-0.296665073435366, 0.406351964841898)
+				c(0.629080163213579, -0.30365074267499)
+			$end 'r2'
+		$end 'FullMatrix'
+	$end 'SMatrix'
+	EnergyError=0
+	IeEnergyError=0
+	$begin 'PortImpedance'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(256.563093345466, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(256.554468855161, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(256.883123484089, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'PortImpedance'
+	$begin 'Gamma'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 185.103520191956)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 185.1034789724)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 185.103943814044)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'Gamma'
+	$begin 'ExtraHfssData'
+		$begin 'Zpi'
+			n=3
+			$begin 'r0'
+				c(256.563093345466, 0)
+				c(256.554468855161, 0)
+				c(256.883123484089, 0)
+			$end 'r0'
+		$end 'Zpi'
+		$begin 'Zwave'
+			n=3
+			$begin 'r0'
+				c(469.210518754918, 0)
+				c(469.210623240525, 0)
+				c(469.209444936955, 0)
+			$end 'r0'
+		$end 'Zwave'
+		$begin 'TerminalPMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(2, 0)
+				c(0, 0)
+				c(0, 0)
+			$end 'r0'
+			$begin 'r1'
+				c(0, 0)
+				c(2, 0)
+				c(0, 0)
+			$end 'r1'
+			$begin 'r2'
+				c(0, 0)
+				c(0, 0)
+				c(2, 0)
+			$end 'r2'
+		$end 'TerminalPMatrix'
+		$begin 'ModalGamma'
+			n=3
+			$begin 'r0'
+				c(0, 185.103520191956)
+				c(0, 185.1034789724)
+				c(0, 185.103943814044)
+			$end 'r0'
+		$end 'ModalGamma'
+	$end 'ExtraHfssData'
+$end 'freq'
+$begin 'freq'
+	Frequency=10900000000
+	DataType='None'
+	$begin 'SMatrix'
+		$begin 'FullMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(-0.105891018749184, -0.174846510435925)
+				c(-0.140166345647203, 0.817387720019779)
+				c(-0.40578784308316, 0.325242566481283)
+			$end 'r0'
+			$begin 'r1'
+				c(-0.140166345647203, 0.817387720019781)
+				c(-0.106295252788476, -0.189142318643664)
+				c(-0.398977715812386, 0.32553647341986)
+			$end 'r1'
+			$begin 'r2'
+				c(-0.405787843083161, 0.325242566481283)
+				c(-0.398977715812385, 0.32553647341986)
+				c(0.672883166227676, -0.10781711701068)
+			$end 'r2'
+		$end 'FullMatrix'
+	$end 'SMatrix'
+	EnergyError=0
+	IeEnergyError=0
+	$begin 'PortImpedance'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(257.876709880203, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(257.868033448652, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(258.198277220145, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'PortImpedance'
+	$begin 'Gamma'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 182.486550615329)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 182.48650880466)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 182.486980312405)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'Gamma'
+	$begin 'ExtraHfssData'
+		$begin 'Zpi'
+			n=3
+			$begin 'r0'
+				c(257.876709880203, 0)
+				c(257.868033448652, 0)
+				c(258.198277220145, 0)
+			$end 'r0'
+		$end 'Zpi'
+		$begin 'Zwave'
+			n=3
+			$begin 'r0'
+				c(471.612565914131, 0)
+				c(471.612673968351, 0)
+				c(471.611455420987, 0)
+			$end 'r0'
+		$end 'Zwave'
+		$begin 'TerminalPMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(2, 0)
+				c(0, 0)
+				c(0, 0)
+			$end 'r0'
+			$begin 'r1'
+				c(0, 0)
+				c(2, 0)
+				c(0, 0)
+			$end 'r1'
+			$begin 'r2'
+				c(0, 0)
+				c(0, 0)
+				c(2, 0)
+			$end 'r2'
+		$end 'TerminalPMatrix'
+		$begin 'ModalGamma'
+			n=3
+			$begin 'r0'
+				c(0, 182.486550615329)
+				c(0, 182.48650880466)
+				c(0, 182.486980312405)
+			$end 'r0'
+		$end 'ModalGamma'
+	$end 'ExtraHfssData'
+$end 'freq'
+$begin 'freq'
+	Frequency=10800000000
+	DataType='None'
+	$begin 'SMatrix'
+		$begin 'FullMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(-0.0471964460505403, -0.198285617586272)
+				c(-0.324404024581874, 0.756477379467884)
+				c(-0.484152708901145, 0.215767159203615)
+			$end 'r0'
+			$begin 'r1'
+				c(-0.324404024581874, 0.756477379467884)
+				c(-0.0458475896255018, -0.209930086933079)
+				c(-0.478007787086605, 0.218723377348775)
+			$end 'r1'
+			$begin 'r2'
+				c(-0.484152708901144, 0.215767159203616)
+				c(-0.478007787086605, 0.218723377348775)
+				c(0.659648510287552, 0.0870239624127226)
+			$end 'r2'
+		$end 'FullMatrix'
+	$end 'SMatrix'
+	EnergyError=0
+	IeEnergyError=0
+	$begin 'PortImpedance'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(259.248237052011, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(259.239506262132, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(259.571407703333, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'PortImpedance'
+	$begin 'Gamma'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 179.855926386151)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 179.855883963946)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 179.856362368084)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'Gamma'
+	$begin 'ExtraHfssData'
+		$begin 'Zpi'
+			n=3
+			$begin 'r0'
+				c(259.248237052011, 0)
+				c(259.239506262132, 0)
+				c(259.571407703333, 0)
+			$end 'r0'
+		$end 'Zpi'
+		$begin 'Zwave'
+			n=3
+			$begin 'r0'
+				c(474.120501569225, 0)
+				c(474.120613398965, 0)
+				c(474.119352274477, 0)
+			$end 'r0'
+		$end 'Zwave'
+		$begin 'TerminalPMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(2, 0)
+				c(0, 0)
+				c(0, 0)
+			$end 'r0'
+			$begin 'r1'
+				c(0, 0)
+				c(2, 0)
+				c(0, 0)
+			$end 'r1'
+			$begin 'r2'
+				c(0, 0)
+				c(0, 0)
+				c(2, 0)
+			$end 'r2'
+		$end 'TerminalPMatrix'
+		$begin 'ModalGamma'
+			n=3
+			$begin 'r0'
+				c(0, 179.855926386151)
+				c(0, 179.855883963946)
+				c(0, 179.856362368084)
+			$end 'r0'
+		$end 'ModalGamma'
+	$end 'ExtraHfssData'
+$end 'freq'
+$begin 'freq'
+	Frequency=10700000000
+	DataType='None'
+	$begin 'SMatrix'
+		$begin 'FullMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(0.0156594520383371, -0.203259986886958)
+				c(-0.488783453793969, 0.65503219673974)
+				c(-0.531747726194516, 0.0877956235303597)
+			$end 'r0'
+			$begin 'r1'
+				c(-0.488783453793967, 0.655032196739739)
+				c(0.0176890179938094, -0.21232667715802)
+				c(-0.52725689016392, 0.0928881537962224)
+			$end 'r1'
+			$begin 'r2'
+				c(-0.531747726194516, 0.0877956235303582)
+				c(-0.52725689016392, 0.0928881537962241)
+				c(0.593683341651694, 0.265421055457469)
+			$end 'r2'
+		$end 'FullMatrix'
+	$end 'SMatrix'
+	EnergyError=0
+	IeEnergyError=0
+	$begin 'PortImpedance'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(260.681465799396, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(260.672678066096, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(261.00631007245, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'PortImpedance'
+	$begin 'Gamma'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 177.211039412538)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 177.210996357178)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 177.211481901515)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'Gamma'
+	$begin 'ExtraHfssData'
+		$begin 'Zpi'
+			n=3
+			$begin 'r0'
+				c(260.681465799396, 0)
+				c(260.672678066096, 0)
+				c(261.00631007245, 0)
+			$end 'r0'
+		$end 'Zpi'
+		$begin 'Zwave'
+			n=3
+			$begin 'r0'
+				c(476.741256957537, 0)
+				c(476.741372787065, 0)
+				c(476.740066556389, 0)
+			$end 'r0'
+		$end 'Zwave'
+		$begin 'TerminalPMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(2, 0)
+				c(0, 0)
+				c(0, 0)
+			$end 'r0'
+			$begin 'r1'
+				c(0, 0)
+				c(2, 0)
+				c(0, 0)
+			$end 'r1'
+			$begin 'r2'
+				c(0, 0)
+				c(0, 0)
+				c(2, 0)
+			$end 'r2'
+		$end 'TerminalPMatrix'
+		$begin 'ModalGamma'
+			n=3
+			$begin 'r0'
+				c(0, 177.211039412538)
+				c(0, 177.210996357178)
+				c(0, 177.211481901515)
+			$end 'r0'
+		$end 'ModalGamma'
+	$end 'ExtraHfssData'
+$end 'freq'
+$begin 'freq'
+	Frequency=10500000000
+	DataType='None'
+	$begin 'SMatrix'
+		$begin 'FullMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(0.131729958259072, -0.157712359288097)
+				c(-0.724786854255958, 0.354824086662392)
+				c(-0.520972608387473, -0.187471209941034)
+			$end 'r0'
+			$begin 'r1'
+				c(-0.724786854255957, 0.354824086662385)
+				c(0.132777353661609, -0.163080508396657)
+				c(-0.521388792161697, -0.180866063610147)
+			$end 'r1'
+			$begin 'r2'
+				c(-0.520972608387474, -0.187471209941026)
+				c(-0.521388792161697, -0.180866063610155)
+				c(0.33881018987131, 0.523536948490649)
+			$end 'r2'
+		$end 'FullMatrix'
+	$end 'SMatrix'
+	EnergyError=0
+	IeEnergyError=0
+	$begin 'PortImpedance'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(263.74992846971, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(263.741018340237, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(264.07834957698, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'PortImpedance'
+	$begin 'Gamma'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 171.875839938926)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 171.875795547085)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 171.876296163172)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'Gamma'
+	$begin 'ExtraHfssData'
+		$begin 'Zpi'
+			n=3
+			$begin 'r0'
+				c(263.74992846971, 0)
+				c(263.741018340237, 0)
+				c(264.07834957698, 0)
+			$end 'r0'
+		$end 'Zpi'
+		$begin 'Zwave'
+			n=3
+			$begin 'r0'
+				c(482.352126986054, 0)
+				c(482.352251567289, 0)
+				c(482.350846642339, 0)
+			$end 'r0'
+		$end 'Zwave'
+		$begin 'TerminalPMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(2, 0)
+				c(0, 0)
+				c(0, 0)
+			$end 'r0'
+			$begin 'r1'
+				c(0, 0)
+				c(2, 0)
+				c(0, 0)
+			$end 'r1'
+			$begin 'r2'
+				c(0, 0)
+				c(0, 0)
+				c(2, 0)
+			$end 'r2'
+		$end 'TerminalPMatrix'
+		$begin 'ModalGamma'
+			n=3
+			$begin 'r0'
+				c(0, 171.875839938926)
+				c(0, 171.875795547085)
+				c(0, 171.876296163172)
+			$end 'r0'
+		$end 'ModalGamma'
+	$end 'ExtraHfssData'
+$end 'freq'
+$begin 'freq'
+	Frequency=10400000000
+	DataType='None'
+	$begin 'SMatrix'
+		$begin 'FullMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(0.174574997595853, -0.11108470145881)
+				c(-0.78373850734169, 0.172326784453565)
+				c(-0.462225740264392, -0.315576545109053)
+			$end 'r0'
+			$begin 'r1'
+				c(-0.783738507341689, 0.172326784453565)
+				c(0.174561900539, -0.115651710651572)
+				c(-0.465042512952658, -0.309751057011867)
+			$end 'r1'
+			$begin 'r2'
+				c(-0.462225740264391, -0.315576545109053)
+				c(-0.465042512952659, -0.309751057011867)
+				c(0.173633850198946, 0.586855892963398)
+			$end 'r2'
+		$end 'FullMatrix'
+	$end 'SMatrix'
+	EnergyError=0
+	IeEnergyError=0
+	$begin 'PortImpedance'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(265.394604600342, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(265.385628593865, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(265.724939306551, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'PortImpedance'
+	$begin 'Gamma'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 169.184094956645)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 169.184049858522)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 169.184558439469)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'Gamma'
+	$begin 'ExtraHfssData'
+		$begin 'Zpi'
+			n=3
+			$begin 'r0'
+				c(265.394604600342, 0)
+				c(265.385628593865, 0)
+				c(265.724939306551, 0)
+			$end 'r0'
+		$end 'Zpi'
+		$begin 'Zwave'
+			n=3
+			$begin 'r0'
+				c(485.359505224077, 0)
+				c(485.359634602718, 0)
+				c(485.358175576761, 0)
+			$end 'r0'
+		$end 'Zwave'
+		$begin 'TerminalPMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(2, 0)
+				c(0, 0)
+				c(0, 0)
+			$end 'r0'
+			$begin 'r1'
+				c(0, 0)
+				c(2, 0)
+				c(0, 0)
+			$end 'r1'
+			$begin 'r2'
+				c(0, 0)
+				c(0, 0)
+				c(2, 0)
+			$end 'r2'
+		$end 'TerminalPMatrix'
+		$begin 'ModalGamma'
+			n=3
+			$begin 'r0'
+				c(0, 169.184094956645)
+				c(0, 169.184049858522)
+				c(0, 169.184558439469)
+			$end 'r0'
+		$end 'ModalGamma'
+	$end 'ExtraHfssData'
+$end 'freq'
+$begin 'freq'
+	Frequency=10600000000
+	DataType='None'
+	$begin 'SMatrix'
+		$begin 'FullMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(0.0771212717929983, -0.18934039796494)
+				c(-0.62465239328446, 0.518679820981713)
+				c(-0.544519728944106, -0.0498138414150067)
+			$end 'r0'
+			$begin 'r1'
+				c(-0.624652393284459, 0.518679820981714)
+				c(0.0789560628306136, -0.196240469176802)
+				c(-0.542354608302933, -0.0434479933081302)
+			$end 'r1'
+			$begin 'r2'
+				c(-0.544519728944106, -0.0498138414150091)
+				c(-0.542354608302933, -0.0434479933081276)
+				c(0.483085292654097, 0.414257403971844)
+			$end 'r2'
+		$end 'FullMatrix'
+	$end 'SMatrix'
+	EnergyError=0
+	IeEnergyError=0
+	$begin 'PortImpedance'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(262.180526535006, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(262.171679089174, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(262.507119304026, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'PortImpedance'
+	$begin 'Gamma'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 174.551241347163)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 174.551197635729)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 174.551690578736)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'Gamma'
+	$begin 'ExtraHfssData'
+		$begin 'Zpi'
+			n=3
+			$begin 'r0'
+				c(262.180526535006, 0)
+				c(262.171679089174, 0)
+				c(262.507119304026, 0)
+			$end 'r0'
+		$end 'Zpi'
+		$begin 'Zwave'
+			n=3
+			$begin 'r0'
+				c(479.482383959168, 0)
+				c(479.482504032035, 0)
+				c(479.481149948632, 0)
+			$end 'r0'
+		$end 'Zwave'
+		$begin 'TerminalPMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(2, 0)
+				c(0, 0)
+				c(0, 0)
+			$end 'r0'
+			$begin 'r1'
+				c(0, 0)
+				c(2, 0)
+				c(0, 0)
+			$end 'r1'
+			$begin 'r2'
+				c(0, 0)
+				c(0, 0)
+				c(2, 0)
+			$end 'r2'
+		$end 'TerminalPMatrix'
+		$begin 'ModalGamma'
+			n=3
+			$begin 'r0'
+				c(0, 174.551241347163)
+				c(0, 174.551197635729)
+				c(0, 174.551690578736)
+			$end 'r0'
+		$end 'ModalGamma'
+	$end 'ExtraHfssData'
+$end 'freq'
+$begin 'freq'
+	Frequency=10300000000
+	DataType='None'
+	$begin 'SMatrix'
+		$begin 'FullMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(0.201701583392548, -0.0534786469683538)
+				c(-0.798125995059804, -0.0188753036401811)
+				c(-0.371879762238426, -0.425206499168526)
+			$end 'r0'
+			$begin 'r1'
+				c(-0.798125995059803, -0.0188753036401815)
+				c(0.200663926007929, -0.0579478889857258)
+				c(-0.376536971227852, -0.420992350502984)
+			$end 'r1'
+			$begin 'r2'
+				c(-0.371879762238427, -0.425206499168526)
+				c(-0.376536971227852, -0.420992350502984)
+				c(0.00109889994079748, 0.60157212205835)
+			$end 'r2'
+		$end 'FullMatrix'
+	$end 'SMatrix'
+	EnergyError=0
+	IeEnergyError=0
+	$begin 'PortImpedance'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(267.119963346555, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(267.110918024571, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(267.452302833887, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'PortImpedance'
+	$begin 'Gamma'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 166.475213622325)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 166.475167790366)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 166.475684646911)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'Gamma'
+	$begin 'ExtraHfssData'
+		$begin 'Zpi'
+			n=3
+			$begin 'r0'
+				c(267.119963346555, 0)
+				c(267.110918024571, 0)
+				c(267.452302833887, 0)
+			$end 'r0'
+		$end 'Zpi'
+		$begin 'Zwave'
+			n=3
+			$begin 'r0'
+				c(488.514407029537, 0)
+				c(488.5145415215, 0)
+				c(488.513024831908, 0)
+			$end 'r0'
+		$end 'Zwave'
+		$begin 'TerminalPMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(2, 0)
+				c(0, 0)
+				c(0, 0)
+			$end 'r0'
+			$begin 'r1'
+				c(0, 0)
+				c(2, 0)
+				c(0, 0)
+			$end 'r1'
+			$begin 'r2'
+				c(0, 0)
+				c(0, 0)
+				c(2, 0)
+			$end 'r2'
+		$end 'TerminalPMatrix'
+		$begin 'ModalGamma'
+			n=3
+			$begin 'r0'
+				c(0, 166.475213622325)
+				c(0, 166.475167790366)
+				c(0, 166.475684646911)
+			$end 'r0'
+		$end 'ModalGamma'
+	$end 'ExtraHfssData'
+$end 'freq'
+$begin 'freq'
+	Frequency=9900000000
+	DataType='None'
+	$begin 'SMatrix'
+		$begin 'FullMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(0.123306234814012, 0.179839428382608)
+				c(-0.424779298852192, -0.660638899548161)
+				c(0.166774204067991, -0.554759866052812)
+			$end 'r0'
+			$begin 'r1'
+				c(-0.424779298852191, -0.660638899548161)
+				c(0.122388885043064, 0.17229519619809)
+				c(0.163187904114517, -0.558411878281726)
+			$end 'r1'
+			$begin 'r2'
+				c(0.16677420406799, -0.554759866052811)
+				c(0.163187904114517, -0.558411878281726)
+				c(-0.517221975888565, 0.241775031128258)
+			$end 'r2'
+		$end 'FullMatrix'
+	$end 'SMatrix'
+	EnergyError=0
+	IeEnergyError=0
+	$begin 'PortImpedance'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(274.95663739535, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(274.947274536063, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(275.298047515097, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'PortImpedance'
+	$begin 'Gamma'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 155.450323688691)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 155.450274606225)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 155.450828119305)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'Gamma'
+	$begin 'ExtraHfssData'
+		$begin 'Zpi'
+			n=3
+			$begin 'r0'
+				c(274.95663739535, 0)
+				c(274.947274536063, 0)
+				c(275.298047515097, 0)
+			$end 'r0'
+		$end 'Zpi'
+		$begin 'Zwave'
+			n=3
+			$begin 'r0'
+				c(502.844027625869, 0)
+				c(502.844186395771, 0)
+				c(502.842395920686, 0)
+			$end 'r0'
+		$end 'Zwave'
+		$begin 'TerminalPMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(2, 0)
+				c(0, 0)
+				c(0, 0)
+			$end 'r0'
+			$begin 'r1'
+				c(0, 0)
+				c(2, 0)
+				c(0, 0)
+			$end 'r1'
+			$begin 'r2'
+				c(0, 0)
+				c(0, 0)
+				c(2, 0)
+			$end 'r2'
+		$end 'TerminalPMatrix'
+		$begin 'ModalGamma'
+			n=3
+			$begin 'r0'
+				c(0, 155.450323688691)
+				c(0, 155.450274606225)
+				c(0, 155.450828119305)
+			$end 'r0'
+		$end 'ModalGamma'
+	$end 'ExtraHfssData'
+$end 'freq'
+$begin 'freq'
+	Frequency=10200000000
+	DataType='None'
+	$begin 'SMatrix'
+		$begin 'FullMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(0.21044464108904, 0.0100844484857172)
+				c(-0.766857993609577, -0.208214218843516)
+				c(-0.255716858733136, -0.508719865745164)
+			$end 'r0'
+			$begin 'r1'
+				c(-0.766857993609578, -0.208214218843515)
+				c(0.208676600103884, 0.00514210155954437)
+				c(-0.261394144327767, -0.506632404589625)
+			$end 'r1'
+			$begin 'r2'
+				c(-0.255716858733136, -0.508719865745166)
+				c(-0.261394144327768, -0.506632404589626)
+				c(-0.165479888754696, 0.568705636251743)
+			$end 'r2'
+		$end 'FullMatrix'
+	$end 'SMatrix'
+	EnergyError=0
+	IeEnergyError=0
+	$begin 'PortImpedance'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(268.931948024971, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(268.922829677887, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(269.266389960598, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'PortImpedance'
+	$begin 'Gamma'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 163.748345480529)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 163.74829888534)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 163.748824348969)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'Gamma'
+	$begin 'ExtraHfssData'
+		$begin 'Zpi'
+			n=3
+			$begin 'r0'
+				c(268.931948024971, 0)
+				c(268.922829677887, 0)
+				c(269.266389960598, 0)
+			$end 'r0'
+		$end 'Zpi'
+		$begin 'Zwave'
+			n=3
+			$begin 'r0'
+				c(491.827698651693, 0)
+				c(491.827838603098, 0)
+				c(491.826260346629, 0)
+			$end 'r0'
+		$end 'Zwave'
+		$begin 'TerminalPMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(2, 0)
+				c(0, 0)
+				c(0, 0)
+			$end 'r0'
+			$begin 'r1'
+				c(0, 0)
+				c(2, 0)
+				c(0, 0)
+			$end 'r1'
+			$begin 'r2'
+				c(0, 0)
+				c(0, 0)
+				c(2, 0)
+			$end 'r2'
+		$end 'TerminalPMatrix'
+		$begin 'ModalGamma'
+			n=3
+			$begin 'r0'
+				c(0, 163.748345480529)
+				c(0, 163.74829888534)
+				c(0, 163.748824348969)
+			$end 'r0'
+		$end 'ModalGamma'
+	$end 'ExtraHfssData'
+$end 'freq'
+$begin 'freq'
+	Frequency=10100000000
+	DataType='None'
+	$begin 'SMatrix'
+		$begin 'FullMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(0.199667937818731, 0.0739736528877469)
+				c(-0.691273044827608, -0.384988695761455)
+				c(-0.121270492758025, -0.560249375280817)
+			$end 'r0'
+			$begin 'r1'
+				c(-0.691273044827609, -0.384988695761455)
+				c(0.197641069344047, 0.0681956593820757)
+				c(-0.12704424126613, -0.560421628902526)
+			$end 'r1'
+			$begin 'r2'
+				c(-0.121270492758023, -0.560249375280816)
+				c(-0.127044241266131, -0.560421628902524)
+				c(-0.313897864027024, 0.492615057283379)
+			$end 'r2'
+		$end 'FullMatrix'
+	$end 'SMatrix'
+	EnergyError=0
+	IeEnergyError=0
+	$begin 'PortImpedance'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(270.837105600126, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(270.827910217752, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(271.173754769107, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'PortImpedance'
+	$begin 'Gamma'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 161.002576617067)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 161.002529227234)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 161.003063652198)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'Gamma'
+	$begin 'ExtraHfssData'
+		$begin 'Zpi'
+			n=3
+			$begin 'r0'
+				c(270.837105600126, 0)
+				c(270.827910217752, 0)
+				c(271.173754769107, 0)
+			$end 'r0'
+		$end 'Zpi'
+		$begin 'Zwave'
+			n=3
+			$begin 'r0'
+				c(495.311349912534, 0)
+				c(495.31149570355, 0)
+				c(495.309851593047, 0)
+			$end 'r0'
+		$end 'Zwave'
+		$begin 'TerminalPMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(2, 0)
+				c(0, 0)
+				c(0, 0)
+			$end 'r0'
+			$begin 'r1'
+				c(0, 0)
+				c(2, 0)
+				c(0, 0)
+			$end 'r1'
+			$begin 'r2'
+				c(0, 0)
+				c(0, 0)
+				c(2, 0)
+			$end 'r2'
+		$end 'TerminalPMatrix'
+		$begin 'ModalGamma'
+			n=3
+			$begin 'r0'
+				c(0, 161.002576617067)
+				c(0, 161.002529227234)
+				c(0, 161.003063652198)
+			$end 'r0'
+		$end 'ModalGamma'
+	$end 'ExtraHfssData'
+$end 'freq'
+$begin 'freq'
+	Frequency=9800000000
+	DataType='None'
+	$begin 'SMatrix'
+		$begin 'FullMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(0.0636460293179426, 0.211582297521315)
+				c(-0.248461780861776, -0.742406109511358)
+				c(0.301494749904063, -0.497376057042505)
+			$end 'r0'
+			$begin 'r1'
+				c(-0.248461780861777, -0.742406109511361)
+				c(0.0639557842190766, 0.203568328346249)
+				c(0.299684001519385, -0.501755921344002)
+			$end 'r1'
+			$begin 'r2'
+				c(0.301494749904064, -0.497376057042505)
+				c(0.299684001519384, -0.501755921344001)
+				c(-0.559030662618941, 0.0873681094137148)
+			$end 'r2'
+		$end 'FullMatrix'
+	$end 'SMatrix'
+	EnergyError=0
+	IeEnergyError=0
+	$begin 'PortImpedance'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(277.187910321288, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(277.178456230176, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(277.531892344446, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'PortImpedance'
+	$begin 'Gamma'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 152.641631158668)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 152.641581173056)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 152.642144871061)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'Gamma'
+	$begin 'ExtraHfssData'
+		$begin 'Zpi'
+			n=3
+			$begin 'r0'
+				c(277.187910321288, 0)
+				c(277.178456230176, 0)
+				c(277.531892344446, 0)
+			$end 'r0'
+		$end 'Zpi'
+		$begin 'Zwave'
+			n=3
+			$begin 'r0'
+				c(506.923949383238, 0)
+				c(506.924115385866, 0)
+				c(506.922243346447, 0)
+			$end 'r0'
+		$end 'Zwave'
+		$begin 'TerminalPMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(2, 0)
+				c(0, 0)
+				c(0, 0)
+			$end 'r0'
+			$begin 'r1'
+				c(0, 0)
+				c(2, 0)
+				c(0, 0)
+			$end 'r1'
+			$begin 'r2'
+				c(0, 0)
+				c(0, 0)
+				c(2, 0)
+			$end 'r2'
+		$end 'TerminalPMatrix'
+		$begin 'ModalGamma'
+			n=3
+			$begin 'r0'
+				c(0, 152.641631158668)
+				c(0, 152.641581173056)
+				c(0, 152.642144871061)
+			$end 'r0'
+		$end 'ModalGamma'
+	$end 'ExtraHfssData'
+$end 'freq'
+$begin 'freq'
+	Frequency=9700000000
+	DataType='None'
+	$begin 'SMatrix'
+		$begin 'FullMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(-0.00403792178927564, 0.22407157100778)
+				c(-0.0564597261611292, -0.778490511516675)
+				c(0.41792878285501, -0.407278751612916)
+			$end 'r0'
+			$begin 'r1'
+				c(-0.0564597261611292, -0.778490511516675)
+				c(-0.00228077303672669, 0.21607828955666)
+				c(0.417907215353586, -0.411610681363289)
+			$end 'r1'
+			$begin 'r2'
+				c(0.41792878285501, -0.407278751612916)
+				c(0.417907215353585, -0.411610681363288)
+				c(-0.557085657323121, -0.0710304701792269)
+			$end 'r2'
+		$end 'FullMatrix'
+	$end 'SMatrix'
+	EnergyError=0
+	IeEnergyError=0
+	$begin 'PortImpedance'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(279.546390179967, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(279.536839253719, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(279.893085496761, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'PortImpedance'
+	$begin 'Gamma'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 149.809602907661)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 149.809551977112)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 149.810126331334)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'Gamma'
+	$begin 'ExtraHfssData'
+		$begin 'Zpi'
+			n=3
+			$begin 'r0'
+				c(279.546390179967, 0)
+				c(279.536839253719, 0)
+				c(279.893085496761, 0)
+			$end 'r0'
+		$end 'Zpi'
+		$begin 'Zwave'
+			n=3
+			$begin 'r0'
+				c(511.23645392975, 0)
+				c(511.23662773411, 0)
+				c(511.234667713634, 0)
+			$end 'r0'
+		$end 'Zwave'
+		$begin 'TerminalPMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(2, 0)
+				c(0, 0)
+				c(0, 0)
+			$end 'r0'
+			$begin 'r1'
+				c(0, 0)
+				c(2, 0)
+				c(0, 0)
+			$end 'r1'
+			$begin 'r2'
+				c(0, 0)
+				c(0, 0)
+				c(2, 0)
+			$end 'r2'
+		$end 'TerminalPMatrix'
+		$begin 'ModalGamma'
+			n=3
+			$begin 'r0'
+				c(0, 149.809602907661)
+				c(0, 149.809551977112)
+				c(0, 149.810126331334)
+			$end 'r0'
+		$end 'ModalGamma'
+	$end 'ExtraHfssData'
+$end 'freq'
+$begin 'freq'
+	Frequency=9600000000
+	DataType='None'
+	$begin 'SMatrix'
+		$begin 'FullMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(-0.0737351697625899, 0.215306740754715)
+				c(0.139633008352311, -0.765714288950705)
+				c(0.508231117245394, -0.289985369052238)
+			$end 'r0'
+			$begin 'r1'
+				c(0.139633008352311, -0.765714288950704)
+				c(-0.0705389443627539, 0.20787920707482)
+				c(0.509700495906989, -0.293598616722733)
+			$end 'r1'
+			$begin 'r2'
+				c(0.508231117245394, -0.289985369052238)
+				c(0.509700495906989, -0.293598616722733)
+				c(-0.512303915589096, -0.221719579653857)
+			$end 'r2'
+		$end 'FullMatrix'
+	$end 'SMatrix'
+	EnergyError=0
+	IeEnergyError=0
+	$begin 'PortImpedance'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(282.043145926958, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(282.033492034069, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(282.392707701784, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'PortImpedance'
+	$begin 'Gamma'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 146.95288978661)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 146.952837865988)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 146.953423385421)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'Gamma'
+	$begin 'ExtraHfssData'
+		$begin 'Zpi'
+			n=3
+			$begin 'r0'
+				c(282.043145926958, 0)
+				c(282.033492034069, 0)
+				c(282.392707701784, 0)
+			$end 'r0'
+		$end 'Zpi'
+		$begin 'Zwave'
+			n=3
+			$begin 'r0'
+				c(515.801777788029, 0)
+				c(515.801960028465, 0)
+				c(515.799904873411, 0)
+			$end 'r0'
+		$end 'Zwave'
+		$begin 'TerminalPMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(2, 0)
+				c(0, 0)
+				c(0, 0)
+			$end 'r0'
+			$begin 'r1'
+				c(0, 0)
+				c(2, 0)
+				c(0, 0)
+			$end 'r1'
+			$begin 'r2'
+				c(0, 0)
+				c(0, 0)
+				c(2, 0)
+			$end 'r2'
+		$end 'TerminalPMatrix'
+		$begin 'ModalGamma'
+			n=3
+			$begin 'r0'
+				c(0, 146.95288978661)
+				c(0, 146.952837865988)
+				c(0, 146.953423385421)
+			$end 'r0'
+		$end 'ModalGamma'
+	$end 'ExtraHfssData'
+$end 'freq'
+$begin 'freq'
+	Frequency=9500000000
+	DataType='None'
+	$begin 'SMatrix'
+		$begin 'FullMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(-0.138925307669055, 0.185099134565389)
+				c(0.327472358784348, -0.703799738911708)
+				c(0.566131192246633, -0.152844117249031)
+			$end 'r0'
+			$begin 'r1'
+				c(0.327472358784347, -0.703799738911708)
+				c(-0.134528867065631, 0.178739196937495)
+				c(0.568566288468345, -0.155288250558549)
+			$end 'r1'
+			$begin 'r2'
+				c(0.566131192246633, -0.152844117249031)
+				c(0.568566288468346, -0.155288250558549)
+				c(-0.428529106246004, -0.353715830778842)
+			$end 'r2'
+		$end 'FullMatrix'
+	$end 'SMatrix'
+	EnergyError=0
+	IeEnergyError=0
+	$begin 'PortImpedance'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(284.690589810356, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(284.680826221656, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(285.043184340703, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'PortImpedance'
+	$begin 'Gamma'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 144.070023400539)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 144.069970440977)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 144.070567676716)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'Gamma'
+	$begin 'ExtraHfssData'
+		$begin 'Zpi'
+			n=3
+			$begin 'r0'
+				c(284.690589810356, 0)
+				c(284.680826221656, 0)
+				c(285.043184340703, 0)
+			$end 'r0'
+		$end 'Zpi'
+		$begin 'Zwave'
+			n=3
+			$begin 'r0'
+				c(520.642613088008, 0)
+				c(520.642804474212, 0)
+				c(520.640646181266, 0)
+			$end 'r0'
+		$end 'Zwave'
+		$begin 'TerminalPMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(2, 0)
+				c(0, 0)
+				c(0, 0)
+			$end 'r0'
+			$begin 'r1'
+				c(0, 0)
+				c(2, 0)
+				c(0, 0)
+			$end 'r1'
+			$begin 'r2'
+				c(0, 0)
+				c(0, 0)
+				c(2, 0)
+			$end 'r2'
+		$end 'TerminalPMatrix'
+		$begin 'ModalGamma'
+			n=3
+			$begin 'r0'
+				c(0, 144.070023400539)
+				c(0, 144.069970440977)
+				c(0, 144.070567676716)
+			$end 'r0'
+		$end 'ModalGamma'
+	$end 'ExtraHfssData'
+$end 'freq'
+$begin 'freq'
+	Frequency=9400000000
+	DataType='None'
+	$begin 'SMatrix'
+		$begin 'FullMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(-0.19310392098904, 0.135212740891101)
+				c(0.494682556156541, -0.595588763777845)
+				c(0.587341703080998, -0.00461598497581667)
+			$end 'r0'
+			$begin 'r1'
+				c(0.494682556156541, -0.595588763777845)
+				c(-0.187939792031625, 0.130287765395727)
+				c(0.590113662101336, -0.00572639997350263)
+			$end 'r1'
+			$begin 'r2'
+				c(0.587341703080997, -0.00461598497581663)
+				c(0.590113662101336, -0.00572639997350245)
+				c(-0.312252417926301, -0.457427500428744)
+			$end 'r2'
+		$end 'FullMatrix'
+	$end 'SMatrix'
+	EnergyError=0
+	IeEnergyError=0
+	$begin 'PortImpedance'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(287.50269135828, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(287.492810665488, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(287.858499638322, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'PortImpedance'
+	$begin 'Gamma'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 141.159401391974)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 141.159347340416)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 141.159956890754)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'Gamma'
+	$begin 'ExtraHfssData'
+		$begin 'Zpi'
+			n=3
+			$begin 'r0'
+				c(287.50269135828, 0)
+				c(287.492810665488, 0)
+				c(287.858499638322, 0)
+			$end 'r0'
+		$end 'Zpi'
+		$begin 'Zwave'
+			n=3
+			$begin 'r0'
+				c(525.784498707943, 0)
+				c(525.784700036951, 0)
+				c(525.782429617997, 0)
+			$end 'r0'
+		$end 'Zwave'
+		$begin 'TerminalPMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(2, 0)
+				c(0, 0)
+				c(0, 0)
+			$end 'r0'
+			$begin 'r1'
+				c(0, 0)
+				c(2, 0)
+				c(0, 0)
+			$end 'r1'
+			$begin 'r2'
+				c(0, 0)
+				c(0, 0)
+				c(2, 0)
+			$end 'r2'
+		$end 'TerminalPMatrix'
+		$begin 'ModalGamma'
+			n=3
+			$begin 'r0'
+				c(0, 141.159401391974)
+				c(0, 141.159347340416)
+				c(0, 141.159956890754)
+			$end 'r0'
+		$end 'ModalGamma'
+	$end 'ExtraHfssData'
+$end 'freq'
+$begin 'freq'
+	Frequency=9300000000
+	DataType='None'
+	$begin 'SMatrix'
+		$begin 'FullMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(-0.23035286360182, 0.0693589102240068)
+				c(0.629649637744518, -0.447085298392603)
+				c(0.569868053110251, 0.145028864357079)
+			$end 'r0'
+			$begin 'r1'
+				c(0.62964963774452, -0.447085298392604)
+				c(-0.224976306149198, 0.0660318902125193)
+				c(0.572380891604632, 0.145126275090706)
+			$end 'r1'
+			$begin 'r2'
+				c(0.569868053110252, 0.145028864357079)
+				c(0.572380891604632, 0.145126275090706)
+				c(-0.172194043618939, -0.525247295180061)
+			$end 'r2'
+		$end 'FullMatrix'
+	$end 'SMatrix'
+	EnergyError=0
+	IeEnergyError=0
+	$begin 'PortImpedance'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(290.495234285796, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(290.48522830551, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(290.854453813239, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'PortImpedance'
+	$begin 'Gamma'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 138.219270337971)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 138.219215136655)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 138.219837652994)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'Gamma'
+	$begin 'ExtraHfssData'
+		$begin 'Zpi'
+			n=3
+			$begin 'r0'
+				c(290.495234285796, 0)
+				c(290.48522830551, 0)
+				c(290.854453813239, 0)
+			$end 'r0'
+		$end 'Zpi'
+		$begin 'Zwave'
+			n=3
+			$begin 'r0'
+				c(531.256289858342, 0)
+				c(531.256502028886, 0)
+				c(531.2541093488, 0)
+			$end 'r0'
+		$end 'Zwave'
+		$begin 'TerminalPMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(2, 0)
+				c(0, 0)
+				c(0, 0)
+			$end 'r0'
+			$begin 'r1'
+				c(0, 0)
+				c(2, 0)
+				c(0, 0)
+			$end 'r1'
+			$begin 'r2'
+				c(0, 0)
+				c(0, 0)
+				c(2, 0)
+			$end 'r2'
+		$end 'TerminalPMatrix'
+		$begin 'ModalGamma'
+			n=3
+			$begin 'r0'
+				c(0, 138.219270337971)
+				c(0, 138.219215136655)
+				c(0, 138.219837652994)
+			$end 'r0'
+		$end 'ModalGamma'
+	$end 'ExtraHfssData'
+$end 'freq'
+$begin 'freq'
+	Frequency=9200000000
+	DataType='None'
+	$begin 'SMatrix'
+		$begin 'FullMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(-0.245916346606621, -0.00697087873690898)
+				c(0.722346358622932, -0.267293890886138)
+				c(0.514202017969676, 0.286081380233562)
+			$end 'r0'
+			$begin 'r1'
+				c(0.722346358622933, -0.267293890886138)
+				c(-0.240910784614206, -0.0087774265211379)
+				c(0.51601450839396, 0.287025594409826)
+			$end 'r1'
+			$begin 'r2'
+				c(0.514202017969677, 0.286081380233562)
+				c(0.51601450839396, 0.287025594409826)
+				c(-0.0187631045826626, -0.552038956765389)
+			$end 'r2'
+		$end 'FullMatrix'
+	$end 'SMatrix'
+	EnergyError=0
+	IeEnergyError=0
+	$begin 'PortImpedance'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(293.686126845889, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(293.675986505732, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(294.048973719462, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'PortImpedance'
+	$begin 'Gamma'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 135.247705773124)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 135.247649358965)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 135.24828555273)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'Gamma'
+	$begin 'ExtraHfssData'
+		$begin 'Zpi'
+			n=3
+			$begin 'r0'
+				c(293.686126845889, 0)
+				c(293.675986505732, 0)
+				c(294.048973719462, 0)
+			$end 'r0'
+		$end 'Zpi'
+		$begin 'Zwave'
+			n=3
+			$begin 'r0'
+				c(537.09072534225, 0)
+				c(537.090949372183, 0)
+				c(537.088422952629, 0)
+			$end 'r0'
+		$end 'Zwave'
+		$begin 'TerminalPMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(2, 0)
+				c(0, 0)
+				c(0, 0)
+			$end 'r0'
+			$begin 'r1'
+				c(0, 0)
+				c(2, 0)
+				c(0, 0)
+			$end 'r1'
+			$begin 'r2'
+				c(0, 0)
+				c(0, 0)
+				c(2, 0)
+			$end 'r2'
+		$end 'TerminalPMatrix'
+		$begin 'ModalGamma'
+			n=3
+			$begin 'r0'
+				c(0, 135.247705773124)
+				c(0, 135.247649358965)
+				c(0, 135.24828555273)
+			$end 'r0'
+		$end 'ModalGamma'
+	$end 'ExtraHfssData'
+$end 'freq'
+$begin 'freq'
+	Frequency=8900000000
+	DataType='None'
+	$begin 'SMatrix'
+		$begin 'FullMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(-0.142999784453518, -0.225361708279733)
+				c(0.686588245658637, 0.33429915537758)
+				c(0.160572413057922, 0.565526584600119)
+			$end 'r0'
+			$begin 'r1'
+				c(0.686588245658637, 0.33429915537758)
+				c(-0.141413135180353, -0.225143865662325)
+				c(0.160076698039192, 0.566152515966491)
+			$end 'r1'
+			$begin 'r2'
+				c(0.160572413057922, 0.565526584600119)
+				c(0.160076698039193, 0.566152515966492)
+				c(0.406268813962729, -0.378402712049318)
+			$end 'r2'
+		$end 'FullMatrix'
+	$end 'SMatrix'
+	EnergyError=0
+	IeEnergyError=0
+	$begin 'PortImpedance'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(304.668395723047, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(304.657786769935, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(305.04364656416, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'PortImpedance'
+	$begin 'Gamma'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 126.122077312277)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 126.122016816241)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 126.122699041938)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'Gamma'
+	$begin 'ExtraHfssData'
+		$begin 'Zpi'
+			n=3
+			$begin 'r0'
+				c(304.668395723047, 0)
+				c(304.657786769935, 0)
+				c(305.04364656416, 0)
+			$end 'r0'
+		$end 'Zpi'
+		$begin 'Zwave'
+			n=3
+			$begin 'r0'
+				c(557.171153819695, 0)
+				c(557.171421073957, 0)
+				c(557.168407209965, 0)
+			$end 'r0'
+		$end 'Zwave'
+		$begin 'TerminalPMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(2, 0)
+				c(0, 0)
+				c(0, 0)
+			$end 'r0'
+			$begin 'r1'
+				c(0, 0)
+				c(2, 0)
+				c(0, 0)
+			$end 'r1'
+			$begin 'r2'
+				c(0, 0)
+				c(0, 0)
+				c(2, 0)
+			$end 'r2'
+		$end 'TerminalPMatrix'
+		$begin 'ModalGamma'
+			n=3
+			$begin 'r0'
+				c(0, 126.122077312277)
+				c(0, 126.122016816241)
+				c(0, 126.122699041938)
+			$end 'r0'
+		$end 'ModalGamma'
+	$end 'ExtraHfssData'
+$end 'freq'
+$begin 'freq'
+	Frequency=9100000000
+	DataType='None'
+	$begin 'SMatrix'
+		$begin 'FullMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(-0.236738332419395, -0.0868404187897542)
+				c(0.765135662135114, -0.0678384837258875)
+				c(0.423384685535589, 0.408808598657696)
+			$end 'r0'
+			$begin 'r1'
+				c(0.765135662135114, -0.0678384837258874)
+				c(-0.23261217007903, -0.0874390126052257)
+				c(0.424292782344999, 0.41010607275499)
+			$end 'r1'
+			$begin 'r2'
+				c(0.423384685535588, 0.408808598657694)
+				c(0.424292782344998, 0.410106072754989)
+				c(0.136582340564093, -0.535494954133945)
+			$end 'r2'
+		$end 'FullMatrix'
+	$end 'SMatrix'
+	EnergyError=0
+	IeEnergyError=0
+	$begin 'PortImpedance'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(297.095779238029, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(297.085494440782, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(297.462490604243, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'PortImpedance'
+	$begin 'Gamma'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 132.242588728966)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 132.242531032835)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 132.243181683584)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'Gamma'
+	$begin 'ExtraHfssData'
+		$begin 'Zpi'
+			n=3
+			$begin 'r0'
+				c(297.095779238029, 0)
+				c(297.085494440782, 0)
+				c(297.462490604243, 0)
+			$end 'r0'
+		$end 'Zpi'
+		$begin 'Zwave'
+			n=3
+			$begin 'r0'
+				c(543.325117369771, 0)
+				c(543.325354417238, 0)
+				c(543.322681197763, 0)
+			$end 'r0'
+		$end 'Zwave'
+		$begin 'TerminalPMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(2, 0)
+				c(0, 0)
+				c(0, 0)
+			$end 'r0'
+			$begin 'r1'
+				c(0, 0)
+				c(2, 0)
+				c(0, 0)
+			$end 'r1'
+			$begin 'r2'
+				c(0, 0)
+				c(0, 0)
+				c(2, 0)
+			$end 'r2'
+		$end 'TerminalPMatrix'
+		$begin 'ModalGamma'
+			n=3
+			$begin 'r0'
+				c(0, 132.242588728966)
+				c(0, 132.242531032835)
+				c(0, 132.243181683584)
+			$end 'r0'
+		$end 'ModalGamma'
+	$end 'ExtraHfssData'
+$end 'freq'
+$begin 'freq'
+	Frequency=9000000000
+	DataType='None'
+	$begin 'SMatrix'
+		$begin 'FullMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(-0.201913042996147, -0.162366752488381)
+				c(0.753493413931555, 0.137640799802974)
+				c(0.302926066295614, 0.504387395267214)
+			$end 'r0'
+			$begin 'r1'
+				c(0.753493413931556, 0.137640799802974)
+				c(-0.199005487373208, -0.162256653985469)
+				c(0.302988923798732, 0.505539307749105)
+			$end 'r1'
+			$begin 'r2'
+				c(0.302926066295614, 0.504387395267216)
+				c(0.302988923798733, 0.505539307749106)
+				c(0.282049418958426, -0.476345462343534)
+			$end 'r2'
+		$end 'FullMatrix'
+	$end 'SMatrix'
+	EnergyError=0
+	IeEnergyError=0
+	$begin 'PortImpedance'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(300.747565844918, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(300.737125305261, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(301.118402767092, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'PortImpedance'
+	$begin 'Gamma'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 129.201578021692)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 129.201518967569)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 129.202184932587)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'Gamma'
+	$begin 'ExtraHfssData'
+		$begin 'Zpi'
+			n=3
+			$begin 'r0'
+				c(300.747565844918, 0)
+				c(300.737125305261, 0)
+				c(301.118402767092, 0)
+			$end 'r0'
+		$end 'Zpi'
+		$begin 'Zwave'
+			n=3
+			$begin 'r0'
+				c(550.002196400438, 0)
+				c(550.002447789874, 0)
+				c(549.999612834803, 0)
+			$end 'r0'
+		$end 'Zwave'
+		$begin 'TerminalPMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(2, 0)
+				c(0, 0)
+				c(0, 0)
+			$end 'r0'
+			$begin 'r1'
+				c(0, 0)
+				c(2, 0)
+				c(0, 0)
+			$end 'r1'
+			$begin 'r2'
+				c(0, 0)
+				c(0, 0)
+				c(2, 0)
+			$end 'r2'
+		$end 'TerminalPMatrix'
+		$begin 'ModalGamma'
+			n=3
+			$begin 'r0'
+				c(0, 129.201578021692)
+				c(0, 129.201518967569)
+				c(0, 129.202184932587)
+			$end 'r0'
+		$end 'ModalGamma'
+	$end 'ExtraHfssData'
+$end 'freq'
+$begin 'freq'
+	Frequency=8700000000
+	DataType='None'
+	$begin 'SMatrix'
+		$begin 'FullMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(0.0279483978970141, -0.28405296034411)
+				c(0.404125021714743, 0.641813925864684)
+				c(-0.150135740761834, 0.566347873228859)
+			$end 'r0'
+			$begin 'r1'
+				c(0.404125021714745, 0.641813925864685)
+				c(0.0276207380978399, -0.285281325025553)
+				c(-0.150458691977297, 0.565660405028755)
+			$end 'r1'
+			$begin 'r2'
+				c(-0.150135740761836, 0.566347873228859)
+				c(-0.150458691977296, 0.565660405028755)
+				c(0.552192775034947, -0.0958278311631563)
+			$end 'r2'
+		$end 'FullMatrix'
+	$end 'SMatrix'
+	EnergyError=0
+	IeEnergyError=0
+	$begin 'PortImpedance'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(313.446936120291, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(313.43594552281, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(313.832009926111, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'PortImpedance'
+	$begin 'Gamma'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 119.835700140811)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 119.835636471252)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 119.836354485178)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'Gamma'
+	$begin 'ExtraHfssData'
+		$begin 'Zpi'
+			n=3
+			$begin 'r0'
+				c(313.446936120291, 0)
+				c(313.43594552281, 0)
+				c(313.832009926111, 0)
+			$end 'r0'
+		$end 'Zpi'
+		$begin 'Zwave'
+			n=3
+			$begin 'r0'
+				c(573.221890916253, 0)
+				c(573.222195473278, 0)
+				c(573.218760943573, 0)
+			$end 'r0'
+		$end 'Zwave'
+		$begin 'TerminalPMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(2, 0)
+				c(0, 0)
+				c(0, 0)
+			$end 'r0'
+			$begin 'r1'
+				c(0, 0)
+				c(2, 0)
+				c(0, 0)
+			$end 'r1'
+			$begin 'r2'
+				c(0, 0)
+				c(0, 0)
+				c(2, 0)
+			$end 'r2'
+		$end 'TerminalPMatrix'
+		$begin 'ModalGamma'
+			n=3
+			$begin 'r0'
+				c(0, 119.835700140811)
+				c(0, 119.835636471252)
+				c(0, 119.836354485178)
+			$end 'r0'
+		$end 'ModalGamma'
+	$end 'ExtraHfssData'
+$end 'freq'
+$begin 'freq'
+	Frequency=8800000000
+	DataType='None'
+	$begin 'SMatrix'
+		$begin 'FullMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(-0.0641562865210368, -0.268083765169665)
+				c(0.567657635276051, 0.507076095487921)
+				c(0.0059178042851513, 0.587042322019678)
+			$end 'r0'
+			$begin 'r1'
+				c(0.567657635276051, 0.507076095487921)
+				c(-0.0637288669273947, -0.268352200573701)
+				c(0.00528832934628466, 0.586972234469105)
+			$end 'r1'
+			$begin 'r2'
+				c(0.00591780428515112, 0.587042322019679)
+				c(0.00528832934628471, 0.586972234469106)
+				c(0.499063743584654, -0.248429670378818)
+			$end 'r2'
+		$end 'FullMatrix'
+	$end 'SMatrix'
+	EnergyError=0
+	IeEnergyError=0
+	$begin 'PortImpedance'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(308.889422555382, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(308.878630890898, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(309.269406990503, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'PortImpedance'
+	$begin 'Gamma'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 123.001195687461)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 123.001133656471)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 123.001833192047)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'Gamma'
+	$begin 'ExtraHfssData'
+		$begin 'Zpi'
+			n=3
+			$begin 'r0'
+				c(308.889422555382, 0)
+				c(308.878630890898, 0)
+				c(309.269406990503, 0)
+			$end 'r0'
+		$end 'Zpi'
+		$begin 'Zwave'
+			n=3
+			$begin 'r0'
+				c(564.88893947546, 0)
+				c(564.889224355925, 0)
+				c(564.886011719994, 0)
+			$end 'r0'
+		$end 'Zwave'
+		$begin 'TerminalPMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(2, 0)
+				c(0, 0)
+				c(0, 0)
+			$end 'r0'
+			$begin 'r1'
+				c(0, 0)
+				c(2, 0)
+				c(0, 0)
+			$end 'r1'
+			$begin 'r2'
+				c(0, 0)
+				c(0, 0)
+				c(2, 0)
+			$end 'r2'
+		$end 'TerminalPMatrix'
+		$begin 'ModalGamma'
+			n=3
+			$begin 'r0'
+				c(0, 123.001195687461)
+				c(0, 123.001133656471)
+				c(0, 123.001833192047)
+			$end 'r0'
+		$end 'ModalGamma'
+	$end 'ExtraHfssData'
+$end 'freq'
+$begin 'freq'
+	Frequency=8600000000
+	DataType='None'
+	$begin 'SMatrix'
+		$begin 'FullMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(0.124469680230872, -0.268868545006243)
+				c(0.207412817410885, 0.726441267294129)
+				c(-0.296055451254586, 0.503816615781649)
+			$end 'r0'
+			$begin 'r1'
+				c(0.207412817410885, 0.726441267294128)
+				c(0.123964009170164, -0.271313214267644)
+				c(-0.295743114388732, 0.502813168912322)
+			$end 'r1'
+			$begin 'r2'
+				c(-0.296055451254585, 0.503816615781649)
+				c(-0.295743114388732, 0.502813168912322)
+				c(0.560027397565049, 0.0678544683959095)
+			$end 'r2'
+		$end 'FullMatrix'
+	$end 'SMatrix'
+	EnergyError=0
+	IeEnergyError=0
+	$begin 'PortImpedance'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(318.383492651502, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(318.372284606823, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(318.774053462653, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'PortImpedance'
+	$begin 'Gamma'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 116.62195783232)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 116.621892408224)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 116.622630208302)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'Gamma'
+	$begin 'ExtraHfssData'
+		$begin 'Zpi'
+			n=3
+			$begin 'r0'
+				c(318.383492651502, 0)
+				c(318.372284606823, 0)
+				c(318.774053462653, 0)
+			$end 'r0'
+		$end 'Zpi'
+		$begin 'Zwave'
+			n=3
+			$begin 'r0'
+				c(582.24779916236, 0)
+				c(582.248125799456, 0)
+				c(582.244442271545, 0)
+			$end 'r0'
+		$end 'Zwave'
+		$begin 'TerminalPMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(2, 0)
+				c(0, 0)
+				c(0, 0)
+			$end 'r0'
+			$begin 'r1'
+				c(0, 0)
+				c(2, 0)
+				c(0, 0)
+			$end 'r1'
+			$begin 'r2'
+				c(0, 0)
+				c(0, 0)
+				c(2, 0)
+			$end 'r2'
+		$end 'TerminalPMatrix'
+		$begin 'ModalGamma'
+			n=3
+			$begin 'r0'
+				c(0, 116.62195783232)
+				c(0, 116.621892408224)
+				c(0, 116.622630208302)
+			$end 'r0'
+		$end 'ModalGamma'
+	$end 'ExtraHfssData'
+$end 'freq'
+$begin 'freq'
+	Frequency=8500000000
+	DataType='None'
+	$begin 'SMatrix'
+		$begin 'FullMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(0.214985717298534, -0.220957926209103)
+				c(-0.00757949202272745, 0.752142443498634)
+				c(-0.420466489962062, 0.402977620979841)
+			$end 'r0'
+			$begin 'r1'
+				c(-0.00757949202272794, 0.752142443498634)
+				c(0.214944291115048, -0.224597876650493)
+				c(-0.419401319352523, 0.402096474537)
+			$end 'r1'
+			$begin 'r2'
+				c(-0.420466489962061, 0.402977620979842)
+				c(-0.419401319352523, 0.402096474537)
+				c(0.520123930220584, 0.229584458338504)
+			$end 'r2'
+		$end 'FullMatrix'
+	$end 'SMatrix'
+	EnergyError=0
+	IeEnergyError=0
+	$begin 'PortImpedance'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(323.749363427017, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(323.737916665191, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(324.145857705357, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'PortImpedance'
+	$begin 'Gamma'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 113.355865316977)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 113.355798007832)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 113.356557065834)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'Gamma'
+	$begin 'ExtraHfssData'
+		$begin 'Zpi'
+			n=3
+			$begin 'r0'
+				c(323.749363427017, 0)
+				c(323.737916665191, 0)
+				c(324.145857705357, 0)
+			$end 'r0'
+		$end 'Zpi'
+		$begin 'Zwave'
+			n=3
+			$begin 'r0'
+				c(592.058555965236, 0)
+				c(592.058907521622, 0)
+				c(592.054942977686, 0)
+			$end 'r0'
+		$end 'Zwave'
+		$begin 'TerminalPMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(2, 0)
+				c(0, 0)
+				c(0, 0)
+			$end 'r0'
+			$begin 'r1'
+				c(0, 0)
+				c(2, 0)
+				c(0, 0)
+			$end 'r1'
+			$begin 'r2'
+				c(0, 0)
+				c(0, 0)
+				c(2, 0)
+			$end 'r2'
+		$end 'TerminalPMatrix'
+		$begin 'ModalGamma'
+			n=3
+			$begin 'r0'
+				c(0, 113.355865316977)
+				c(0, 113.355798007832)
+				c(0, 113.356557065834)
+			$end 'r0'
+		$end 'ModalGamma'
+	$end 'ExtraHfssData'
+$end 'freq'
+$begin 'freq'
+	Frequency=8400000000
+	DataType='None'
+	$begin 'SMatrix'
+		$begin 'FullMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(0.288353963139633, -0.142176817692889)
+				c(-0.223344537468738, 0.714421227171922)
+				c(-0.513013786288804, 0.270507166779471)
+			$end 'r0'
+			$begin 'r1'
+				c(-0.223344537468737, 0.714421227171922)
+				c(0.289356793878023, -0.146705281487858)
+				c(-0.511334904301552, 0.270196871951108)
+			$end 'r1'
+			$begin 'r2'
+				c(-0.513013786288805, 0.27050716677947)
+				c(-0.511334904301552, 0.270196871951109)
+				c(0.433649043586687, 0.375661417802891)
+			$end 'r2'
+		$end 'FullMatrix'
+	$end 'SMatrix'
+	EnergyError=0
+	IeEnergyError=0
+	$begin 'PortImpedance'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(329.604412919986, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(329.59270282702, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(330.007344459574, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'PortImpedance'
+	$begin 'Gamma'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 110.032760974129)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 110.032691632177)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 110.033473614391)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'Gamma'
+	$begin 'ExtraHfssData'
+		$begin 'Zpi'
+			n=3
+			$begin 'r0'
+				c(329.604412919986, 0)
+				c(329.59270282702, 0)
+				c(330.007344459574, 0)
+			$end 'r0'
+		$end 'Zpi'
+		$begin 'Zwave'
+			n=3
+			$begin 'r0'
+				c(602.763585958165, 0)
+				c(602.763965816217, 0)
+				c(602.759682113403, 0)
+			$end 'r0'
+		$end 'Zwave'
+		$begin 'TerminalPMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(2, 0)
+				c(0, 0)
+				c(0, 0)
+			$end 'r0'
+			$begin 'r1'
+				c(0, 0)
+				c(2, 0)
+				c(0, 0)
+			$end 'r1'
+			$begin 'r2'
+				c(0, 0)
+				c(0, 0)
+				c(2, 0)
+			$end 'r2'
+		$end 'TerminalPMatrix'
+		$begin 'ModalGamma'
+			n=3
+			$begin 'r0'
+				c(0, 110.032760974129)
+				c(0, 110.032691632177)
+				c(0, 110.033473614391)
+			$end 'r0'
+		$end 'ModalGamma'
+	$end 'ExtraHfssData'
+$end 'freq'
+$begin 'freq'
+	Frequency=8300000000
+	DataType='None'
+	$begin 'SMatrix'
+		$begin 'FullMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(0.333800225083904, -0.0381751901536433)
+				c(-0.420973456395017, 0.613958282305059)
+				c(-0.565246433689166, 0.115987544125226)
+			$end 'r0'
+			$begin 'r1'
+				c(-0.420973456395018, 0.61395828230506)
+				c(0.336242417678307, -0.0430491104321573)
+				c(-0.563325549839087, 0.116570631563833)
+			$end 'r1'
+			$begin 'r2'
+				c(-0.565246433689166, 0.115987544125226)
+				c(-0.563325549839086, 0.116570631563833)
+				c(0.30561899799977, 0.492662155666938)
+			$end 'r2'
+		$end 'FullMatrix'
+	$end 'SMatrix'
+	EnergyError=0
+	IeEnergyError=0
+	$begin 'PortImpedance'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(336.020565280805, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(336.008563141946, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(336.430505676022, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'PortImpedance'
+	$begin 'Gamma'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 106.647315513009)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 106.647243969843)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 106.648050775391)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'Gamma'
+	$begin 'ExtraHfssData'
+		$begin 'Zpi'
+			n=3
+			$begin 'r0'
+				c(336.020565280805, 0)
+				c(336.008563141946, 0)
+				c(336.430505676022, 0)
+			$end 'r0'
+		$end 'Zpi'
+		$begin 'Zwave'
+			n=3
+			$begin 'r0'
+				c(614.494353751788, 0)
+				c(614.494765978768, 0)
+				c(614.490117250706, 0)
+			$end 'r0'
+		$end 'Zwave'
+		$begin 'TerminalPMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(2, 0)
+				c(0, 0)
+				c(0, 0)
+			$end 'r0'
+			$begin 'r1'
+				c(0, 0)
+				c(2, 0)
+				c(0, 0)
+			$end 'r1'
+			$begin 'r2'
+				c(0, 0)
+				c(0, 0)
+				c(2, 0)
+			$end 'r2'
+		$end 'TerminalPMatrix'
+		$begin 'ModalGamma'
+			n=3
+			$begin 'r0'
+				c(0, 106.647315513009)
+				c(0, 106.647243969843)
+				c(0, 106.648050775391)
+			$end 'r0'
+		$end 'ModalGamma'
+	$end 'ExtraHfssData'
+$end 'freq'
+$begin 'freq'
+	Frequency=8200000000
+	DataType='None'
+	$begin 'SMatrix'
+		$begin 'FullMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(0.342189395457312, 0.0815575321056024)
+				c(-0.581662899632537, 0.457156592700581)
+				c(-0.57146352031505, -0.0485834589546543)
+			$end 'r0'
+			$begin 'r1'
+				c(-0.581662899632536, 0.457156592700579)
+				c(0.346189471141967, 0.0770157082903968)
+				c(-0.569812822405036, -0.0470201989707149)
+			$end 'r1'
+			$begin 'r2'
+				c(-0.571463520315051, -0.0485834589546532)
+				c(-0.569812822405038, -0.0470201989707162)
+				c(0.144914729437024, 0.568481540570039)
+			$end 'r2'
+		$end 'FullMatrix'
+	$end 'SMatrix'
+	EnergyError=0
+	IeEnergyError=0
+	$begin 'PortImpedance'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(343.085089622304, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(343.072761634914, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(343.502691271794, 0)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'PortImpedance'
+	$begin 'Gamma'
+		MatrixSize=3
+		NumberOfBlocks=3
+		Block0_Size=1
+		$begin 'Block0'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 103.193393477415)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block0'
+		Block1_Size=1
+		$begin 'Block1'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 103.193319539671)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block1'
+		Block2_Size=1
+		$begin 'Block2'
+			$begin 'FullMatrix'
+				m=1
+				n=1
+				$begin 'r0'
+					c(0, 103.19415334913)
+				$end 'r0'
+			$end 'FullMatrix'
+		$end 'Block2'
+	$end 'Gamma'
+	$begin 'ExtraHfssData'
+		$begin 'Zpi'
+			n=3
+			$begin 'r0'
+				c(343.085089622304, 0)
+				c(343.072761634914, 0)
+				c(343.502691271794, 0)
+			$end 'r0'
+		$end 'Zpi'
+		$begin 'Zwave'
+			n=3
+			$begin 'r0'
+				c(627.410366997809, 0)
+				c(627.410816535704, 0)
+				c(627.405747052047, 0)
+			$end 'r0'
+		$end 'Zwave'
+		$begin 'TerminalPMatrix'
+			m=3
+			n=3
+			$begin 'r0'
+				c(2, 0)
+				c(0, 0)
+				c(0, 0)
+			$end 'r0'
+			$begin 'r1'
+				c(0, 0)
+				c(2, 0)
+				c(0, 0)
+			$end 'r1'
+			$begin 'r2'
+				c(0, 0)
+				c(0, 0)
+				c(2, 0)
+			$end 'r2'
+		$end 'TerminalPMatrix'
+		$begin 'ModalGamma'
+			n=3
+			$begin 'r0'
+				c(0, 103.193393477415)
+				c(0, 103.193319539671)
+				c(0, 103.19415334913)
+			$end 'r0'
+		$end 'ModalGamma'
+	$end 'ExtraHfssData'
+$end 'freq'

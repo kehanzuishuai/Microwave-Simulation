@@ -1,0 +1,8 @@
+*.[dD][oO][cC]*
+*.pdf
+*.zip
+*.rar
+*.7z
+*.aedt.lock
+~$*
+__pycache__/

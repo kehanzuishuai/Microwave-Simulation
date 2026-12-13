@@ -1,0 +1,238 @@
+$begin '$base_index$'
+  $begin 'properties'
+    all_levels=000000000000
+    time(year=000000002026, month=000000000012, day=000000000013, hour=000000000013, min=000000000020, sec=000000000026)
+    version=000000000000
+  $end 'properties'
+  $begin '$base_index$'
+    $index$(pos=000000006125, lin=000000000217, lvl=000000000000)
+  $end '$base_index$'
+$end '$base_index$'
+$begin 'SolutionBlock3'
+	SolutionName='AdaptivePass'
+	SolutionID=16
+	V=0
+	$begin 'States'
+		F(VID=18, Ver=0)
+	$end 'States'
+	$begin 'Definition'
+		SamplingInterpolation=false
+		Frequencies(14000000000)
+		SolutionType=6
+		CenterFreq=0
+	$end 'Definition'
+	IsImported=false
+	IsTable=false
+	IsMatrixDataTable=false
+	SweepID=-1
+	KeepAllFastSweepFields=false
+	$begin 'M'
+		$begin 'SubData'
+			ID=1
+			M(VID=18, Ver=0, File='DV18_SOL16_M1_V0.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=2
+			M(VID=18, Ver=0, File='DV18_SOL16_M2_V0.sd')
+		$end 'SubData'
+	$end 'M'
+$end 'SolutionBlock3'
+$begin 'BlockMapName'
+	FileHeader='SolutionBlock1'
+	'SolutionKey(SimSetup=15, Instance=\'SetupDefinition\', Solution=-1, VersionID=0)'='SolutionBlock5'
+	'SolutionKey(SimSetup=15, Instance=\'SolutionDefinition\', Solution=16, VersionID=0)'='SolutionBlock3'
+	'SolutionKey(SimSetup=15, Instance=\'SolutionDefinition\', Solution=17, VersionID=0)'='SolutionBlock4'
+	'SolutionKey(SimSetup=15, Instance=\'SolutionDefinition\', Solution=21, VersionID=0)'='SolutionBlock2'
+$end 'BlockMapName'
+$begin 'SolutionBlock4'
+	SolutionName='LastAdaptive'
+	SolutionID=17
+	V=0
+	$begin 'States'
+		F(VID=18, Ver=0)
+	$end 'States'
+	$begin 'Definition'
+		SamplingInterpolation=false
+		Frequencies(14000000000)
+		SolutionType=6
+		CenterFreq=0
+	$end 'Definition'
+	IsImported=false
+	IsTable=false
+	IsMatrixDataTable=false
+	SweepID=-1
+	KeepAllFastSweepFields=false
+	$begin 'M'
+		$begin 'SubData'
+			ID=0
+			M(VID=18, Ver=0, File='DV18_SOL17_M0_V0.sd')
+		$end 'SubData'
+	$end 'M'
+	$begin 'Fields'
+		IDDblMap(79, 14000000000)
+		$begin 'DataMap'
+			VID=18
+			Ver=0
+			F(DblID=79, Dir='DV18_S17_V0_F79/')
+		$end 'DataMap'
+	$end 'Fields'
+$end 'SolutionBlock4'
+$begin 'SolutionBlock2'
+	SolutionName='Sweep14'
+	SolutionID=21
+	V=0
+	$begin 'States'
+		F(VID=18, Ver=0)
+	$end 'States'
+	$begin 'Definition'
+		SamplingInterpolation=false
+		Frequencies(13500000000, 13600000000, 13700000000, 13800000000, 13900000000, 14000000000, 14100000000, 14200000000, 14300000000, 14400000000, 14500000000)
+		SolutionType=6
+		CenterFreq=0
+	$end 'Definition'
+	IsImported=false
+	IsTable=false
+	IsMatrixDataTable=false
+	SweepID=0
+	KeepAllFastSweepFields=false
+	$begin 'M'
+		$begin 'SubData'
+			ID=0
+			M(VID=18, Ver=0, File='DV18_SOL21_M0_V0.sd')
+		$end 'SubData'
+	$end 'M'
+	$begin 'Fields'
+		IDDblMap(87, 14000000000, 89, 14500000000, 90, 14400000000, 91, 14300000000, 92, 14200000000, 93, 14100000000, 94, 13900000000, 95, 13800000000, 96, 13700000000, 97, 13600000000, 98, 13500000000)
+		$begin 'DataMap'
+			VID=18
+			Ver=0
+			F(DblID=98, Dir='DV18_S21_V0_F98/')
+			F(DblID=97, Dir='DV18_S21_V0_F97/')
+			F(DblID=96, Dir='DV18_S21_V0_F96/')
+			F(DblID=95, Dir='DV18_S21_V0_F95/')
+			F(DblID=94, Dir='DV18_S21_V0_F94/')
+			F(DblID=87, Dir='DV18_S21_V0_F87/')
+			F(DblID=93, Dir='DV18_S21_V0_F93/')
+			F(DblID=92, Dir='DV18_S21_V0_F92/')
+			F(DblID=91, Dir='DV18_S21_V0_F91/')
+			F(DblID=90, Dir='DV18_S21_V0_F90/')
+			F(DblID=89, Dir='DV18_S21_V0_F89/')
+		$end 'DataMap'
+	$end 'Fields'
+	$begin 'SolverUsage'
+		IDDblMap(99, 14500000000, 100, 14400000000, 101, 14300000000, 102, 14200000000, 103, 14100000000, 104, 13900000000, 105, 13800000000, 106, 13700000000, 107, 13600000000, 108, 13500000000)
+		$begin 'DataMap'
+			VID=18
+			Ver=0
+			SU(DblID=108, SU='DV18_S21_V0_F108_SU.txt')
+			SU(DblID=107, SU='DV18_S21_V0_F107_SU.txt')
+			SU(DblID=106, SU='DV18_S21_V0_F106_SU.txt')
+			SU(DblID=105, SU='DV18_S21_V0_F105_SU.txt')
+			SU(DblID=104, SU='DV18_S21_V0_F104_SU.txt')
+			SU(DblID=103, SU='DV18_S21_V0_F103_SU.txt')
+			SU(DblID=102, SU='DV18_S21_V0_F102_SU.txt')
+			SU(DblID=101, SU='DV18_S21_V0_F101_SU.txt')
+			SU(DblID=100, SU='DV18_S21_V0_F100_SU.txt')
+			SU(DblID=99, SU='DV18_S21_V0_F99_SU.txt')
+		$end 'DataMap'
+	$end 'SolverUsage'
+$end 'SolutionBlock2'
+$begin 'SolutionBlock5'
+	SimSetupID=15
+	SimSetupName='Setup1'
+	VersionID=0
+	$begin 'EmConvergenceData'
+		EmConv(VID=18, Ver=0, EmConv='DV18_S15_V0.EMConvData')
+	$end 'EmConvergenceData'
+	IsImported=false
+	IsTable=false
+	SolveSetupID=0
+	$begin 'CurrMeshes'
+		M(VID=18, Ver=0, Dir='DV18_S15_V0.cmesh/')
+	$end 'CurrMeshes'
+	MeshAssemVersionID=0
+	$begin 'NextAssemVersionID'
+		NextUniqueID=1
+		MoveBackwards=false
+	$end 'NextAssemVersionID'
+	$begin 'ADP'
+		$begin 'SubData'
+			ID=2
+			ADP(VID=18, Ver=0, Dir='DV18_S15_ADP2_V0.sd/')
+		$end 'SubData'
+	$end 'ADP'
+	$begin 'SU'
+		$begin 'SubData'
+			ID=1
+			SU(VID=18, Ver=0, File='DV18_S15_SD1_V0.su')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=2
+			SU(VID=18, Ver=0, File='DV18_S15_SD2_V0.su')
+		$end 'SubData'
+	$end 'SU'
+	$begin 'WaveAdapt'
+		WA(VID=18, Ver=0, A=1)
+	$end 'WaveAdapt'
+	$begin 'LastPassNumbers'
+		LP(VID=18, Ver=0, P=2)
+	$end 'LastPassNumbers'
+	$begin 'Profiles'
+		P(VID=18, Ver=0, File='DV18_S15_V0.profile')
+	$end 'Profiles'
+	$begin 'MI'
+		$begin 'SubData'
+			ID=0
+			MI(VID=18, Ver=0, Dir='DV18_S15_MI0_V0.sd/')
+		$end 'SubData'
+	$end 'MI'
+$end 'SolutionBlock5'
+$begin 'SolutionBlock1'
+	ProductName=''
+	CircuitName='DualMode_13p5_to_14p5GHz'
+	VersionID=10
+	PostProcess=false
+	LossLess=true
+	NextUniqueID=279
+	MoveBackwards=false
+	$begin 'VariationIDs'
+		Map(V='', ID=18)
+	$end 'VariationIDs'
+	$begin 'LinkedDataList'
+	$end 'LinkedDataList'
+	$begin 'InitialMeshes'
+		M(VID=18, Ver=10, Dir='DV18_V10.imesh/')
+	$end 'InitialMeshes'
+	MeshAssemVersionID=12
+	$begin 'NextAssemVersionID'
+		NextUniqueID=13
+		MoveBackwards=false
+	$end 'NextAssemVersionID'
+	$begin 'DefinitionMeshes'
+		$begin 'DefMeshes_Comp-1'
+			DefinitionID=-1
+			VersionID=11
+			VIDMap('', 74)
+			DM(VID=74, Ver=11, Dir='NDV74_V11.dmesh/')
+		$end 'DefMeshes_Comp-1'
+	$end 'DefinitionMeshes'
+	$begin 'MI'
+		$begin 'SubData'
+			ID=0
+			MI(VID=18, Ver=10, Dir='DV18_MI0_V10.sd/')
+		$end 'SubData'
+	$end 'MI'
+	VersionID2=0
+$end 'SolutionBlock1'
+$begin '$index$'
+	$begin '$index$'
+		SolutionBlock1(pos=5284, lin=180, lvl=0)
+		SolutionBlock3(pos=370, lin=1, lvl=0)
+		BlockMapName(pos=951, lin=30, lvl=0)
+		SolutionBlock4(pos=1435, lin=37, lvl=0)
+		SolutionBlock2(pos=2078, lin=70, lvl=0)
+		SolutionBlock5(pos=4160, lin=130, lvl=0)
+		$base_index$(pos=0, lin=1, lvl=0)
+		$index$(pos=6125, lin=217, lvl=0)
+	$end '$index$'
+$end '$index$'

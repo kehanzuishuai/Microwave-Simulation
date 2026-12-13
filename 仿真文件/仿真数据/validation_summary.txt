@@ -1,0 +1,40 @@
+H-plane waveguide tee reconstruction validation
+===============================================
+
+Geometry and ports
+- WR-90 aperture: 22.86 mm x 10.16 mm
+- Main-guide port reference planes: x=-35 mm (P1), x=57.86 mm (P2)
+- H-plane branch port reference plane: y=-35 mm (P3)
+- Mapping to assignment labels: P3 -> port 4 input; P1 -> port 2; P2 -> port 3
+
+Single-mode design
+- Converged: true
+- Delta S target: 0.02
+- Actual passes: 2 / 12
+- Final Delta S: 0.016854250328838326
+- Final solved elements: 995
+- Sweep: 8.2-12.4 GHz, 0.1 GHz, 43 points
+- Maximum reciprocity error over sweep: 8.408611e-14
+- Maximum passive power-balance error over sweep: 8.149037e-14
+
+10 GHz H-plane branch excitation (P3)
+- |S(P1,P3)|: -4.783918 dB
+- |S(P2,P3)|: -4.753671 dB
+- Output amplitude difference: -0.030247 dB
+- Output phase difference: 0.504171 deg
+- Input power balance: 1.000000000000
+
+Dual-mode design
+- Converged: true
+- Delta S target: 0.02
+- Actual passes: 2 / 12
+- Final Delta S: 0.013644554490999751
+- Final solved elements: 2265
+- Sweep: 13.5-14.5 GHz, 0.1 GHz, 11 points
+- Port modes: 2 per port, 6 x 6 modal S matrix
+- Maximum modal reciprocity error over sweep: 2.451641e-10
+- Maximum modal passive power-balance error over sweep: 8.128032e-11
+
+Note
+- This is a physically consistent reconstruction from the supplied screenshots and WR-90 dimensions.
+- It is not a byte-for-byte recovery of the missing original .aedt project.

@@ -1,0 +1,3 @@
+*.aedt -text
+*.aedtresults/** -text
+**/*.aedtresults/** -text
